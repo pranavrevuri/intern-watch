@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:54:43.849010+00:00",
+  "generated_at": "2026-11-28T20:50:12.593498+00:00",
   "companies": [
     {
       "name": "1Password",
@@ -53,20 +53,20 @@
       "career_urls": [
         "https://www.jobs.abbott/us/en/early-careers"
       ],
-      "rolling": "Yes. Positions close within 30 days of posting or when filled",
-      "pay": "$16.85 to $33.75/hr on six of the seven US summer 2027 postings live on November 25, 2026 (the Waukegan 2027 IT Intern posting prints $9.42 to $33.59/hr); engin",
+      "rolling": "Yes. Each posting closes at its own end date (December 4, 2026 to January 29, 2027 for those live on November 28, 2026; two print none) or earlier when filled",
+      "pay": "$16.85 to $33.75/hr on five of the six US summer 2027 postings live on November 28, 2026 (the Waukegan 2027 IT Intern posting prints $9.42 to $33.59/hr); engine",
       "tech_tracks": "Engineering; IT / Software",
       "tracks_total": 6,
       "programs": "8+ internship tracks across 4 business segments, plus 6\u20138 month co-ops",
       "no_formal_program": false,
-      "faq_open_answer": "They opened on August 17, 2026, and the cycle is now partly closed. The Finance Internship (ten US locations) came down after its November 1, 2026 end date, the Operations Internship Program is no longer listed, and six postings closed at their November 20 end date. On November 25, 2026, 7 US summer 2027 postings were live on jobs.abbott: Corporate Global Marketing and External Affairs (end date N",
+      "faq_open_answer": "They opened on August 17, 2026, and the cycle is now partly closed. The Finance Internship (ten US locations) came down after its November 1, 2026 end date, the Operations Internship Program is no longer listed, six postings closed at their November 20 end date, and Corporate Global Marketing and External Affairs closed at its November 27 end date. On November 28, 2026, 6 US summer 2027 postings w",
       "interview": "After applying through Workday, expect a recruiter screen (phone or virtual, 15\u201345 minutes) or an on-demand video interview where you answer behavioral questions like \"why this role\" and \"describe a time you disagreed with a teammate.\" Finalists have one or two interviews with hiring managers that a",
       "visa": "Abbott\u2019s postings are explicit: candidates must be eligible to work in the US without requiring sponsorship. However, international students on OPT or CPT through their university may still be eligible. Abbott doesn't sp",
       "window": [
         "2026-11",
         "2027-03"
       ],
-      "window_text": "Partly closed. Closed: 2027 Finance Internship (end date November 1, 2026), the Operations Internship Program, and six postings that reached their November 20 end date (Nutrition Consumer Sales, Nutrition Inside Sales HCP, and the Finance, Operations, Science and General Business Cancer Diagnostics interns). Live on November 25, 2026 (7 US postings): Corporate Global Marketing and External Affairs"
+      "window_text": "Partly closed. Closed: 2027 Finance Internship (end date November 1, 2026), the Operations Internship Program, six postings that reached their November 20 end date (Nutrition Consumer Sales, Nutrition Inside Sales HCP, and the Finance, Operations, Science and General Business Cancer Diagnostics interns), and Corporate Global Marketing and External Affairs (Abbott Park, end date November 27). Live "
     },
     {
       "name": "AbbVie",
@@ -839,14 +839,14 @@
       "tracks_total": 6,
       "programs": "5 academic tracks plus Alexion Rare Disease, Leaders in Finance Tomorrow, and Statistics specializations",
       "no_formal_program": false,
-      "faq_open_answer": "They are open now. On November 25, 2026, AstraZeneca's Workday careers site listed 34 open US summer 2027 intern postings, most posted November 3 to 19 and closing between November 29 and December 10, 2026. The latest are the Undergraduate R&D Wet Lab internship in Gaithersburg, MD (closes December 31, 2026) and the Statistics Summer Intern (closes January 14, 2027). The October postings in Freder",
+      "faq_open_answer": "They are open now. On November 28, 2026, AstraZeneca's Workday careers site listed 32 open US summer 2027 intern postings, most posted November 3 to 19 and closing between November 29 and December 10, 2026; ten list November 29 as the last day. The latest are the Undergraduate R&D Wet Lab internship in Gaithersburg, MD (closes December 31, 2026) and the Statistics Summer Intern (closes January 14,",
       "interview": "After an ATS resume screen, expect a HireVue video interview with behavioral questions scored primarily on your transcript. Some roles add an SHL assessment (60\u201390 minutes of quantitative reasoning and situational judgment). Finalists do a 20\u201330 minute phone screen followed by a formal 45\u201390 minute ",
       "visa": "F-1 students may participate via CPT (Curricular Practical Training) if the internship aligns with their academic program. However, AstraZeneca typically requires candidates to have unrestricted US work authorization wit",
       "window": [
         "2027-06",
         "2027-11"
       ],
-      "window_text": "Summer 2027: OPEN. On November 25, 2026 AstraZeneca's Workday site listed 34 open US summer 2027 intern postings, most posted November 3 to 19, with printed closing dates from November 25, 2026 to January 14, 2027 (most between November 29 and December 10). The October postings in Frederick, Cambridge and New Haven have passed their closing dates"
+      "window_text": "Summer 2027: OPEN. On November 28, 2026 AstraZeneca's Workday site listed 32 open US summer 2027 intern postings, most posted November 3 to 19, with printed closing dates from November 29, 2026 to January 14, 2027 (28 of them between November 29 and December 10). The October postings in Frederick, Cambridge and New Haven have passed their closing dates"
     },
     {
       "name": "AT&T",
@@ -1065,12 +1065,12 @@
       "no_formal_program": false,
       "faq_open_answer": null,
       "interview": "Barclays runs a four-stage funnel, and the rolling timeline means each stage can start within days of the previous one: 1. Apply through search.jobs.barclays or the Workday portal with your resume, transcript, and short application questions. Barclays posts separate listings per track, so choose you",
-      "visa": "No. Barclays explicitly states it will not sponsor applicants for work visas or provide any employment-based immigration sponsorship for internships, post-graduation programs, or permanent employment. This includes no as",
+      "visa": "Not if you are outside STEM. The summer 2028 postings say Barclays \u201cwill not sponsor applicants for work visas or offer any employment-based immigration sponsorship for individuals who are not enrolled in, or do not grad",
       "window": [
-        "2026-12",
-        "2027-02"
+        "2026-11",
+        "2026-11"
       ],
-      "window_text": "Summer 2028 Summer Analyst (IB, Markets): not open yet, expected around December 2026 to February 2027, rolling. Summer 2027, still open on 15 October 2026: Technology Developer (Whippany, NJ), US Consumer Bank Analyst (Wilmington, DE) and Banking Associate for MBA students (New York, Chicago, San Francisco, Houston). The other US summer 2027 tracks (Operations, Compliance, Quantitative Finance As"
+      "window_text": "Summer 2028 Summer Analyst: open since 23 November 2026, rolling, no deadline listed (checked 28 November 2026). Nine US tracks are live: Banking Coverage/M&A, Banking Capital Markets, Public Finance, Sales Trading and Structuring, Markets Quantitative, Equity Research and Credit Research in New York, plus Banking Analyst in Chicago and San Francisco. Summer 2028 Technology (Whippany, NJ) and US C"
     },
     {
       "name": "BCG",
@@ -1919,7 +1919,7 @@
         "2026-11",
         "2026-11"
       ],
-      "window_text": "Still open for summer 2027: 15 US intern and 5 co-op reqs live on November 25, 2026. Closed since November 17: Amplify Marketing Specialist I at its Nov 21 end date and Splunk Solutions Engineer; three reqs posted Nov 20 and 21 (AI Researcher II, Data Science Analyst II and a first Technical Sales I req) came down within days. Earlier, PROPEL, Business Analyst I, Software Engineer Full-Stack / Bac"
+      "window_text": "Still open for summer 2027: 12 US intern and 2 co-op reqs live on November 28, 2026. Closed since November 25: AI Cybersecurity Engineer I at its Nov 26 end date; Communications Specialist I, Mechanical Engineer I, Hardware Engineer PhD (Intern), Hardware Engineer I (Co-op) and Systems Quality Engineer I (Co-op) at Nov 27; Hardware Engineer II (Co-op) and Software Engineer Data & AI PhD on Nov 28,"
     },
     {
       "name": "Citadel",
@@ -2821,19 +2821,19 @@
         "https://careers.duolingo.com/?type=Intern"
       ],
       "rolling": "No. Duolingo uses hard deadlines. Missing the window means waiting until the next annual cycle",
-      "pay": "Standard: $50\u2013$52/hr. Thrive: $43\u2013$45/hr. Both include a $1,000/month housing stipend, daily catered meals, and relocation support (Levels.fyi, Summer 2025 data",
+      "pay": "The summer 2027 Product Designer, Thrive Intern posting (Pittsburgh, PA), the one undergraduate posting open, lists $43 to $45 an hour (checked November 28, 202",
       "tech_tracks": "Software Engineer Intern (Standard); Data Science Intern (Standard); Software Engineer, Thrive Intern",
       "tracks_total": 6,
       "programs": "6+ tracks across two tiers: SWE, Data Science, APM (Standard); SWE, Product Design, Studio Art (Thrive). Product Management Thrive added in recent cycles",
       "no_formal_program": false,
-      "faq_open_answer": "They already did. Standard SWE, Thrive SWE and APM postings for summer 2027 went live on careers.duolingo.com on September 15\u201316, 2026. The two SWE reqs closed on September 30, 2026 and APM closed on October 7, 2026 (deadlines printed in the postings). Illustrator, Intern (Detroit, MI) closed on its November 5, 2026 deadline. On November 7, 2026 the one undergraduate intern posting listed was Data",
+      "faq_open_answer": "They already did. Standard SWE, Thrive SWE and APM postings for summer 2027 went live on careers.duolingo.com on September 15\u201316, 2026. The two SWE reqs closed on September 30, 2026 and APM closed on October 7, 2026 (deadlines printed in the postings). Illustrator, Intern (Detroit, MI) closed on its November 5, 2026 deadline. Data Scientist, Intern (New York or Pittsburgh), posted October 15, 2026",
       "interview": "For engineering: a 60-minute CodeSignal OA, a 60-minute live technical interview, then a virtual onsite with pair programming (75 min), code review (60 min), whiteboard (60 min), and a coffee chat. APM replaces coding with a take-home feature proposal and two 45-minute product interviews.",
       "visa": "CPT and OPT supported for F-1 students. H-1B and TN visa sponsorship available for full-time conversion. Duolingo sponsored 59 visas in a recent year",
       "window": [
         "2026-11",
-        "2027-09"
+        "2026-12"
       ],
-      "window_text": "Partly closed: SWE and Thrive SWE (posted September 15\u201316, 2026) closed on their September 30, 2026 deadline, and APM closed on its October 7, 2026 deadline. Illustrator, Intern (Detroit, MI) closed on its November 5, 2026 deadline. Open on November 7, 2026: Data Scientist, Intern (New York or Pittsburgh, posted October 15, 2026, for undergraduate or Master's students graduating Fall 2027 or Sprin"
+      "window_text": "Partly closed: SWE and Thrive SWE (posted September 15\u201316, 2026) closed on their September 30, 2026 deadline, and APM closed on its October 7, 2026 deadline. Illustrator, Intern (Detroit, MI) closed on its November 5, 2026 deadline. Data Scientist, Intern (New York or Pittsburgh, posted October 15, 2026) has since been taken down. Open on November 28, 2026: Product Designer, Thrive Intern (Pittsbu"
     },
     {
       "name": "DuPont",
@@ -3367,12 +3367,12 @@
       "no_formal_program": false,
       "faq_open_answer": null,
       "interview": "Fiserv's funnel runs 3 to 4 rounds, with an average of about 25 days from application to hire and an interview difficulty of 2.6 out of 5: 1. Apply on careers.fiserv.com or the Workday portal . Create a profile, submit a one-page ATS-friendly resume highlighting projects, coursework, and internships",
-      "visa": "No. As of November 25, 2026, all three open summer 2027 postings (Cybersecurity in Columbus and Berkeley Heights, finance in Alpharetta) require valid and unrestricted US work authorization and say F-1 holders (OPT, CPT,",
+      "visa": "No. The open Alpharetta finance posting (as of November 28, 2026) and the Cybersecurity postings that closed November 27 require valid and unrestricted US work authorization and say F-1 holders (OPT, CPT, STEM) will not ",
       "window": [
         "2026-11",
         "2026-11"
       ],
-      "window_text": "Open for summer 2027 as of November 25, 2026: Finance & Accounting Internship in Alpharetta (posted November 9, posting end date November 29); 2027 Technology Internship Program, Cybersecurity, in Columbus OH and Berkeley Heights NJ (posted November 16, posting end date November 27). Closed: Finance Internship Program (New York), ended November 14; Finance & Accounting Internship (Milwaukee), ende"
+      "window_text": "One summer 2027 posting open as of November 28, 2026: Finance & Accounting Internship in Alpharetta (posted November 9, posting end date November 29). Closed: Finance Internship Program (New York), ended November 14; Finance & Accounting Internship (Milwaukee), ended November 23; 2027 Technology Internship Program, Cybersecurity, in Columbus OH and Berkeley Heights NJ (posted November 16), ended N"
     },
     {
       "name": "Five Rings",
@@ -3540,14 +3540,14 @@
       "tracks_total": 6,
       "programs": "6+ internship tracks across Gas Power, Wind, Nuclear, Digital Technology, Commercial, Finance, and Grid",
       "no_formal_program": false,
-      "faq_open_answer": "They are open now: 36 US intern and co-op requisitions titled 2027 were live on November 26, 2026 (the newest posted November 24), and the end dates they print run from November 27 to December 31, 2026; 23 print none. Summer 2028 is not posted yet; if the Summer 2027 pattern repeats, expect the earliest Summer 2028 engineering postings between January and March 2027 and the main wave around Septem",
+      "faq_open_answer": "They are open now: 34 US intern and co-op requisitions titled 2027 were live on November 28, 2026 (the newest posted November 24), and the end dates they print run from November 30 to December 31, 2026; 23 print none. Summer 2028 is not posted yet; if the Summer 2027 pattern repeats, expect the earliest Summer 2028 engineering postings between January and March 2027 and the main wave around Septem",
       "interview": "Expect 2 rounds over about 26 days total. The interview is a mix of behavioral and technical questions, though Glassdoor rates the difficulty at only 2.4 out of 5. You will likely meet with an HR representative and a team member on Zoom or Teams. Behavioral questions focus on leadership, teamwork, a",
       "visa": "No. All US internship postings state applicants must have \"the ability to work in the United States for an unlimited amount of time without sponsorship.\" This language is stricter than many other companies and likely exc",
       "window": [
         "2026-11",
         "2027-09"
       ],
-      "window_text": "Open now for summer 2027: 36 US intern and co-op reqs titled 2027 were listed on November 26, 2026 (25 naming summer, plus Spring and Fall 2027 terms), posted or reposted from August through November 24, including six manufacturing and automation internships in Charleroi, PA posted November 24. No single deadline; 13 of them print an end date, from November 27 to December 31, 2026, so check each r"
+      "window_text": "Open now for summer 2027: 34 US intern and co-op reqs titled 2027 were listed on November 28, 2026 (25 naming summer, plus Spring and Fall 2027 terms), posted or reposted from August through November 24, including six manufacturing and automation internships in Charleroi, PA posted November 24. No single deadline; 11 of them print an end date, from November 30 to December 31, 2026 (two that printe"
     },
     {
       "name": "Genentech",
@@ -3562,14 +3562,14 @@
       "tracks_total": 6,
       "programs": "4 major tracks: Life Sciences and Research, Engineering and Manufacturing, Data and Technology (computational biology, AI, bioinformatics), Business and Operations. Plus the Genentech Community College Internship Program",
       "no_formal_program": false,
-      "faq_open_answer": "They are open. On November 26, 2026, twenty-five 2027 Summer Intern postings were live: 23 in South San Francisco and one in New York City, posted November 13 to 25 with Workday end dates from November 27 to December 10, 2026, and Hillsboro Technical Operations in Hillsboro, Oregon, with an end date of January 1, 2027. The Summer 2027 Community College Internship Program postings list December 5. ",
+      "faq_open_answer": "They are open. On November 28, 2026, twenty-three 2027 Summer Intern postings were live: 21 in South San Francisco and one in New York City, posted November 17 to 25 with Workday end dates from December 2 to December 10, 2026, and Hillsboro Technical Operations in Hillsboro, Oregon, with an end date of January 1, 2027. The Summer 2027 Community College Internship Program postings list December 5. ",
       "interview": "You apply with a resume, cover letter, and letters of recommendation. Then a phone screen with HR, a call with the hiring manager (sometimes including a short research presentation), a knowledge interview on your field, and a behavioral round using the STAR method. The average time to offer is 37 da",
       "visa": "International students may apply. Visa sponsorship availability varies by position and department. You must be legally authorized to work in the US during the internship",
       "window": [
         "2026-11",
         "2026-11"
       ],
-      "window_text": "Open: on November 26, 2026, twenty-five 2027 Summer Intern postings were live on Genentech's job board: 23 in South San Francisco, one in New York City (AI for Drug Discovery) and Hillsboro Technical Operations in Hillsboro, Oregon. The South San Francisco and New York postings went up November 13 to 25 with Workday end dates from November 27 to December 10, 2026; Hillsboro lists January 1, 2027. "
+      "window_text": "Open: on November 28, 2026, twenty-three 2027 Summer Intern postings were live on Genentech's job board: 21 in South San Francisco, one in New York City (AI for Drug Discovery) and Hillsboro Technical Operations in Hillsboro, Oregon. The South San Francisco and New York postings went up November 17 to 25 with Workday end dates from December 2 to December 10, 2026; Hillsboro lists January 1, 2027. "
     },
     {
       "name": "General Dynamics",
@@ -7277,20 +7277,20 @@
         "https://careers.roche.com/global/en/roche-internship-program",
         "https://careers.gene.com/us/en/internships"
       ],
-      "rolling": "Yes in effect. Postings may close before stated deadlines, Genentech posts positions \"on an ongoing basis,\" and most summer 2027 postings checked Nov 26, 2026 l",
+      "rolling": "Yes in effect. Postings may close before stated deadlines, Genentech posts positions \"on an ongoing basis,\" and most summer 2027 postings checked Nov 28, 2026 l",
       "pay": "Roche median $37/hr ($28\u2013$49); Genentech median $35/hr ($28\u2013$45); summer 2027 postings checked Nov 14, 2026 list $25\u2013$55/hr by role and degree (Roche Tucson eng",
       "tech_tracks": "Genentech Summer Internship; Genentech Research Intern (PhD); Genentech Co-Op",
       "tracks_total": 7,
       "programs": "7+ named US programs across Roche and Genentech, plus global tracks (OUR, RiSE, RICH) and rotational pipelines",
       "no_formal_program": false,
-      "faq_open_answer": "They are open now. Based on the prior cycle, the main wave of Roche and Genentech summer 2027 postings runs from November 2026 through March 2027, with most hiring decisions made by March 2027. As of November 26, 2026, 40 US summer 2027 internship postings are live across both companies (9 Roche, 31 Genentech, including five Genentech Community College Internship Program roles). The earliest list ",
+      "faq_open_answer": "They are open now. Based on the prior cycle, the main wave of Roche and Genentech summer 2027 postings runs from November 2026 through March 2027, with most hiring decisions made by March 2027. As of November 28, 2026, 36 US summer 2027 internship postings are live across both companies (7 Roche, 29 Genentech, including five Genentech Community College Internship Program roles). The earliest lists",
       "interview": "After applying, most candidates go through a phone or video screen (20 to 30 minutes) followed by one to three interviews mixing technical and behavioral questions. Some programs add an assessment center, group exercise, or presentation. The entire process averages about 42 days from application to ",
       "visa": null,
       "window": [
         "2026-11",
         "2026-11"
       ],
-      "window_text": "Main wave open: 40 US summer 2027 postings live as of Nov 26, 2026 (9 Roche, 31 Genentech, five of them Genentech Community College Internship Program roles), 20 of them new since Nov 20. Earliest posting end dates Nov 27, 2026 (Roche Computational Science, two Genentech roles); 35 list Dec 2 to 10, 2026; Genentech's Hillsboro Technical Operations runs to Jan 1, 2027. Roche's Tucson Systems & Hard"
+      "window_text": "Main wave open: 36 US summer 2027 postings live as of Nov 28, 2026 (7 Roche, 29 Genentech, five of them Genentech Community College Internship Program roles), 20 of them posted since Nov 20. Earliest posting end date Nov 30, 2026 (Genentech's MBA Finance Summer Associate); 33 list Dec 2 to 10, 2026; Roche's Indianapolis Service Data and Analytics runs to Dec 19 and Genentech's Hillsboro Technical "
     },
     {
       "name": "Rocket Lab",
@@ -8354,7 +8354,7 @@
         "2027-06",
         "2027-06"
       ],
-      "window_text": "Open: fifteen Summer 2027 reqs were live on T-Mobile's Workday on November 26, 2026. The first wave ended October 23 and 27, and the second wave (posted October 27 to 29) came down in early November. A third wave posted November 20 to 25, 2026: Software Engineering (eight reqs across Bellevue, Overland Park and Frisco), Data Analyst (REQ383587 and REQ383588, Bellevue), Database Platform Engineerin"
+      "window_text": "Open: eleven Summer 2027 reqs were live on T-Mobile's Workday on November 28, 2026. The first wave ended October 23 and 27, and the second wave (posted October 27 to 29) came down in early November. A third wave posted November 20 to 25, 2026; four of its reqs (a Bellevue Software Engineering req, both Data Analyst reqs and Fiber Technical Engineering Operations) came down at their November 27 Wor"
     },
     {
       "name": "T. Rowe Price",
