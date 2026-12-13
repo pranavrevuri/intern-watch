@@ -1,7 +1,9 @@
 {
-"checked_at": "2026-12-12T14:47:15.340250+00:00",
+"checked_at": "2026-12-13T03:18:45.710501+00:00",
 "seen_keys": [
+"addleshaw goddard::\u2705 open]",
 "adobe::\u2705 open]",
+"aetna / cvs health::\ud83d\udd25 closing soon]",
 "akuna capital::software engineer intern (summer 2027, python / c++ / full stack / c# .net)",
 "amazon::future engineer",
 "amazon::propel",
@@ -10,6 +12,7 @@
 "apple::hardware undergrad engineering internship",
 "apple::machine learning & ai undergrad internship",
 "apple::software undergrad engineering internship",
+"aqr capital management::\u2705 open]",
 "aquatic capital::software engineer intern (summer 2027)",
 "architecture and design foundation / dallas ad ex::\u2705 open]",
 "arrowstreet capital::quantitative developer intern",
@@ -37,6 +40,8 @@
 "blue origin::avionics software intern (spring 2027) \ud83c\uddfa\ud83c\uddf8",
 "blue origin::software developer intern (spring 2027) \ud83c\uddfa\ud83c\uddf8",
 "bridgewater::rising fellows",
+"bristows::\u2705 open]",
+"burger king foundation / scholarship america::\ud83d\udd25 closing soon]",
 "canva::\u2705 open]",
 "capital one::teip",
 "career pathways initiative::\u2705 open]",
@@ -48,10 +53,12 @@
 "citadel::discover citadel",
 "citadel::launch",
 "cloudfit software::future intern, early interest (summer 2027, software / ai/ml / cyber) \ud83c\uddfa\ud83c\uddf8",
+"coaction specialty insurance::\u2705 open]",
 "coca-cola scholars foundation::\u2705 open]",
 "coca-cola scholars foundation::\ud83d\udd25 closing soon]",
 "coinbase::\ud83d\udd25 closing soon]",
 "cornell university / einaudi center::\u2705 open]",
+"covington & burling::\u2705 open]",
 "ctgt::software engineering intern / research intern, interpretability (summer 2027)",
 "cubist systematic strategies::quantitative developer intern",
 "d. e. shaw::software developer intern",
@@ -61,6 +68,7 @@
 "dartmouth college \u2014 leslie center for the humanities::\u2705 open]",
 "databricks::student fellows program",
 "databricks::\u2705 open]",
+"dechert::\u2705 open]",
 "dexcom::2027 us summer internship, early interest",
 "dimehealth ai::forward deployed engineering intern \u23f3",
 "dropbox::swe intern",
@@ -68,17 +76,21 @@
 "duolingo::thrive",
 "durham university::\u2705 open]",
 "ea::pathfinder",
+"eastern illinois university \u2014 school of business::\u2705 open]",
 "elevenlabs::\u2705 open]",
 "elks national foundation::\u2705 open]",
 "elks national foundation::\ud83d\udd25 closing soon]",
 "ellipsis labs::software engineer intern (summer 2027)",
 "epic::software developer intern \u23f3",
 "eversheds sutherland::\u2705 open]",
+"fidelity international::\u2705 open]",
 "five rings::link",
 "five rings::software developer intern (summer 2027)",
 "five rings::\u2705 open]",
 "fmg insurance::\u2705 open]",
 "fmg insurance::\ud83d\udd25 closing soon]",
+"fred hutch cancer center::\u23f3 opens soon]",
+"freshfields::\u2705 open]",
 "gates foundation::\u2705 open]",
 "gates foundation::\ud83d\udd25 closing soon]",
 "gateway engineers::freshman internship \u2014 summer 2027 (complete freshman year before summer; return as sophomore; paid 64-hour civil enginee",
@@ -94,23 +106,29 @@
 "google::step / asdi",
 "google::summer of code",
 "google::\u2705 open]",
+"gsa capital::\u2705 open]",
 "hagan scholarship foundation::\u23f3 opens soon]",
 "hagan scholarship foundation::\u2705 open]",
 "hagan scholarship foundation::\ud83d\udd25 closing soon]",
 "handshake::\u2705 open]",
 "headstart fellowship::\ud83d\udd25 closing soon]",
+"hntb::civil engineering micro-internship \u2014 summer 2027 (8 weeks; built for freshman and sophomore engineering students; civil/",
 "houlihan lokey::\u2705 open]",
 "houlihan lokey::\ud83d\udd25 closing soon]",
 "hrt::witti",
+"hsbc uk::\ud83d\udd25 closing soon]",
 "hudson river trading::software engineering intern (summer 2027, c++ / python)",
+"hudson river trading::\u2705 open]",
 "icahn school of medicine at mount sinai::\u2705 open]",
 "imc trading::machine learning research intern (summer 2027)",
 "imc trading::software engineer intern (summer 2027)",
+"imc trading::\u2705 open]",
 "insight partners::\u2705 open]",
 "insight partners::\ud83d\udd25 closing soon]",
 "ioscholarships::\u2705 open]",
 "jack kent cooke foundation::\u2705 open]",
 "jack kent cooke foundation::\ud83d\udd25 closing soon]",
+"jackie robinson foundation::\u2705 open]",
 "james madison university::\u2705 open]",
 "jane street::focus (replaces jsip)",
 "jane street::fttp",
@@ -134,8 +152,11 @@
 "lincoln international::\u2705 open]",
 "lincoln international::\ud83d\udd25 closing soon]",
 "linkedin::first play",
+"linklaters::\u2705 open]",
 "liveramp::software engineer intern, pixel serving",
 "lufco::summer intern (cs / software / engineering) \ud83c\uddfa\ud83c\uddf8",
+"macfarlanes::\u2705 open]",
+"mayer brown::\u2705 open]",
 "microsoft::explore",
 "microsoft::learn student ambassadors",
 "microsoft::\u2705 open]",
@@ -150,6 +171,7 @@
 "montana state university honors college::\ud83d\udd25 closing soon]",
 "moonshot (formerly opentrade)::\u2705 open]",
 "morgan stanley::early insights",
+"morgan stanley::\u2705 open]",
 "naive::software engineer intern \ud83c\uddfa\ud83c\uddf8 \u23f3",
 "nash::full stack engineering intern \ud83c\uddfa\ud83c\uddf8 \u23f3",
 "national geographic society \u00d7 the nature conservancy::\u2705 open]",
@@ -173,6 +195,7 @@
 "optiver::software engineer intern (chicago)",
 "optiver::\u2705 open]",
 "optiver::\ud83d\udd25 closing soon]",
+"osborne clarke::\u2705 open]",
 "outreachy::outreachy",
 "palantir::accelerate",
 "palantir::forward deployed software engineer intern, commercial (summer 2027, grad dec 2027 / spring 2028)",
@@ -191,6 +214,7 @@
 "posse foundation::\u2705 open]",
 "princess polly::\u2705 open]",
 "princeton university / office of undergraduate research::\u2705 open]",
+"pwc uk::\u2705 open]",
 "pwc::\u2705 open]",
 "questbridge::\u2705 open]",
 "questbridge::\ud83d\udd25 closing soon]",
@@ -201,9 +225,13 @@
 "rmit university / george alexander foundation::\u2705 open]",
 "rmit university / idea::\u2705 open]",
 "rmit university / idea::\ud83d\udd25 closing soon]",
+"ronald reagan presidential foundation & institute::\u2705 open]",
+"rpc (reynolds porter chamberlain)::\u2705 open]",
 "salesforce::ai builder, emerging talent",
 "salesforce::futureforce launchpad",
 "salesforce::software engineer intern (futureforce) \ud83d\udd12",
+"salisbury university foundation::\u2705 open]",
+"sam houston state university \u2014 college of criminal justice::\u2705 open]",
 "san francisco state university / genentech foundation::\u2705 open]",
 "scale ai::ai builder intern (open to all undergrads; no class-year gate) \u2014 deadline: rolling",
 "schonfeld::2027 summer internships, express your interest",
@@ -213,6 +241,7 @@
 "shpe::\u2705 open]",
 "sig::discovery day",
 "sig::discovery event",
+"simmons & simmons::\u2705 open]",
 "sisterson & co. llp::\u2705 open]",
 "skydio::software engineer intern (fall 2026 / winter 2027)",
 "slaughter and may::\u2705 open]",
@@ -233,10 +262,12 @@
 "the home depot::\ud83d\udd25 closing soon]",
 "the rockefeller university / cuny hunter college::\u2705 open]",
 "the trade desk::software engineering intern (north america, summer 2027)",
+"the vegetarian resource group::\u2705 open]",
 "tiktok::applied scientist intern, monetization technology (phd, 2027 start)",
 "touro college of pharmacy / touro university::\u2705 open]",
 "tower research capital::quantitative developer intern (summer 2027)",
 "tsmc arizona::engineering intern (12 roles: process, equipment, cim / software)",
+"tulane university school of medicine \u2014 department of surgery::\u2705 open]",
 "two sigma::ai research scientist intern (ms / phd)",
 "two sigma::first-year swe",
 "two sigma::freshman swe",
@@ -245,10 +276,13 @@
 "uber::\ud83d\udd25 closing soon]",
 "uncf / fidelity investments::\u2705 open]",
 "unison (ge aerospace)::engineering intern (summer 2027) \ud83d\udec2 \ud83c\uddfa\ud83c\uddf8",
+"university at buffalo \u2014 startup and innovation collaboratory::\u2705 open]",
 "university of florida \u2014 center for undergraduate research::\u2705 open]",
 "university of florida \u2014 center for undergraduate research::\ud83d\udd25 closing soon]",
 "university of hong kong::\u2705 open]",
+"university of memphis \u2014 college of education::\u2705 open]",
 "university of minnesota twin cities \u2014 pre-health student resource center::\ud83d\udd25 closing soon]",
+"university of nebraska at omaha \u2014 journalism::\u2705 open]",
 "university of north carolina wilmington::\u2705 open]",
 "university of north carolina wilmington::\ud83d\udd25 closing soon]",
 "university of north texas / terry foundation::\u2705 open]",
@@ -261,8 +295,11 @@
 "weiss asset management::\ud83d\udd25 closing soon]",
 "wells fargo::discovery",
 "wells fargo::sophomore experience",
+"west virginia university \u2014 health careers opportunity program (hcop)::\u2705 open]",
 "western digital::software engineering intern (summer 2027)",
 "western kentucky university::\u2705 open]",
+"william & mary \u2014 charles center / monroe scholars::\u2705 open]",
+"willkie farr & gallagher::\u2705 open]",
 "womenhack::\u2705 open]",
 "word of life bible institute::\u2705 open]",
 "y combinator::\ud83d\udd25 closing soon]"
@@ -279,180 +316,36 @@
 },
 {
 "section": "Underclassmen Internships",
-"name": "Systems Engineering Intern II \u2014 Summer 2027 (Current Sophomores; Complete 2nd Undergraduate Year Before Summer 2027; EE/",
-"org": "BAE Systems",
+"name": "Civil Engineering Micro-Internship \u2014 Summer 2027 (8 Weeks; Built for Freshman and Sophomore Engineering Students; Civil/",
+"org": "HNTB",
 "detail": "\u2705 OPEN]",
-"location": "Nashua / Hudson / Manchester / Merrimack, NH (on-site)",
-"link": "https://jobs.baesystems.com/global/en/job/128225BR/Systems-Engineering-Intern-II-Summer-2027-NH-Onsite",
-"posted": "Oct 13, 2026"
+"location": "Dallas, TX / Plano, TX (in-person)",
+"link": "https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Dallas-TX/Civil-Engineering-Micro-Internship--Summer-2027-_R-31595",
+"posted": "Dec 12, 2026"
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Girls Who Invest",
-"detail": "GWI Scholars Program (2027) \u2014 Deadline: October 15, 2026 (11:59 PM Local Time)",
+"org": "Aetna / CVS Health",
+"detail": "Virtual Underwriting Externship \u2014 Intro to Insurance & Underwriting, Winter 2027 (Undergraduates with sophomore standing; December 2028\u2013May 2029 graduation; unp",
 "location": "",
-"link": "https://apply.girlswhoinvest.org/register/?id=c237d6ee-c63f-42e8-bdc0-96191a986b11",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Aetna-CVS-Health-Virtual-Underwriting-Externship-Program---Intro-to-Insurance---Underwriting_R1086685",
 "posted": ""
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\ud83d\udd25 CLOSING SOON]",
-"org": "JPMorganChase",
-"detail": "Investment Banking & Markets Insights Program (December 2026) \u2014 Deadline: October 15, 2026 (12:00 PM ET)",
+"org": "HSBC UK",
+"detail": "Sheffield Tech Insight Programme (2027) \u2014 Deadline: December 18, 2026 (rolling review; may close early)",
 "location": "",
-"link": "https://jpmc.recsolu.com/app/collect/event/PmuqzKf0GsBN1KG_vpKrBA",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Stifel",
-"detail": "Emerging Leaders Webinar (October 2026) \u2014 Deadline: October 14, 2026 (11:59 PM EST, as published)",
-"location": "",
-"link": "https://stifel.zoom.us/webinar/register/WN_oQfCtXbuRFyk6q6OMmBCEQ",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Blackstone",
-"detail": "EMEA Future Leaders Spring Insight Programme (2027) \u2014 Deadline: Oct 16, 2026",
-"location": "",
-"link": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-EMEA-Future-Leaders-Spring-Insight-Programme_45529",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "University of Minnesota Twin Cities \u2014 Pre-Health Student Resource Center",
-"detail": "Health Profession Pathways \u2014 Spring 2027 First-Year Cohort \u2014 Deadline: October 21, 2026 (time and time zone not published)",
-"location": "",
-"link": "https://umn.qualtrics.com/jfe/form/SV_5o8Kt7VGpCPQ4TQ",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "KeyBanc Capital Markets",
-"detail": "Investment Banking Sophomore Series (2027) \u2014 Deadline: October 30, 2026",
-"location": "",
-"link": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=5a2KjEEc3kGOoxie4rSBs4AXk6c5n19OhIGoCOjEsZ9URTI1QUw2SjNZWElBVEhXUDFBSTUxTUJOWiQlQCN0PWcu&route=shorturl",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Johns Hopkins University \u2014 Life Design Lab",
-"detail": "BioTech Engineering Internship Academy (Spring 2027) \u2014 Deadline: Oct 30, 2026",
-"location": "",
-"link": "https://jh.qualtrics.com/jfe/form/SV_ey6RVne03xbh3Zc",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Jane Street",
-"detail": "FOCUS \u2014 London (2027) \u2014 Deadline: November 8, 2026 (11:59 PM GMT)",
-"location": "",
-"link": "https://www.janestreet.com/apply-focus-ldn/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Jane Street",
-"detail": "FOCUS \u2014 New York (2027) \u2014 Deadline: November 15, 2026 (11:59 PM EST)",
-"location": "",
-"link": "https://www.janestreet.com/apply-focus-nyc/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Point72",
-"detail": "Academy Spring Insight Programme \u2014 UK (2027) \u2014 Deadline: Nov 15, 2026, 11:59pm UTC",
-"location": "",
-"link": "https://job-boards.greenhouse.io/point72/jobs/8845395002?gh_jid=8845395002",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Susquehanna",
-"detail": "Discovery \u2014 Trading System Engineer (2027) \u2014 Deadline: November 16, 2026",
-"location": "",
-"link": "https://careers.sig.com/jobs/11491?lang=en-us",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Susquehanna",
-"detail": "Discovery \u2014 Quantitative Trading & Strategy Development (2027) \u2014 Deadline: November 16, 2026",
-"location": "",
-"link": "https://careers.sig.com/jobs/11148?lang=en-us",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Susquehanna",
-"detail": "Discovery \u2014 Equity + Macro Research (2027) \u2014 Deadline: November 16, 2026",
-"location": "",
-"link": "https://careers.sig.com/jobs/11150?lang=en-us",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Lincoln International",
-"detail": "Women in Finance Workshop (2026) \u2014 Deadline: Oct 30, 2026",
-"location": "",
-"link": "https://www.lincolninternational.com/greenhouse/?gh_jid=8169633",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Bain Capital",
-"detail": "Investors of Tomorrow \u2014 Boston (November 2026) \u2014 Deadline: October 25, 2026 (11:59 PM EST, as published)",
-"location": "",
-"link": "https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/Bain-Capital-Investors-of-Tomorrow---November-December-2026_REQ_108406",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Lincoln International",
-"detail": "Sophomore Job Shadow Program (2026) \u2014 Deadline: Oct 30, 2026",
-"location": "",
-"link": "https://www.lincolninternational.com/greenhouse/?gh_jid=8170413",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Baird",
-"detail": "Women in Equity Research Event (2026) \u2014 Deadline: Oct 15, 2026",
-"location": "",
-"link": "https://flows.beamery.com/httpwwwrwbairdcom/baird-women-in-equity-research-event-(virtual)",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Houlihan Lokey",
-"detail": "Investment Banking Insight Day \u2014 Corporate Finance (2026) \u2014 Deadline: Oct 19, 2026",
-"location": "",
-"link": "https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/XMLNAME-2026-Houlihan-Lokey-Investment-Banking-Insight-Day_R3628",
+"link": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/",
 "posted": ""
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Optiver",
-"detail": "FutureFocus: Quants (2027) \u2014 Deadline: December 6, 2026 (UK/Ireland) / February 1, 2027 (EU), 23:59 CET",
+"detail": "FutureFocus: Quants (2027) \u2014 Deadline: February 1, 2027 (23:59 CET)",
 "location": "",
 "link": "https://www.optiver.com/join-us/jobs/trading/amsterdam/futurefocus-quants-2027/",
 "posted": ""
@@ -461,18 +354,9 @@
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Golden Apple Foundation",
-"detail": "Golden Apple Scholars \u2014 College Freshman/Sophomore Track, 2026\u201327 Application \u2014 Deadline: December 1, 2026 priority; March 1, 2027 final (time and time zone not",
+"detail": "Golden Apple Scholars \u2014 College Freshman/Sophomore Track, 2026\u201327 Application \u2014 Deadline: March 1, 2027 final (December 1, 2026 priority date has passed; time a",
 "location": "",
 "link": "https://goldenapple-38434.app451.sites.451.io/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Insight Partners",
-"detail": "Inclusion by Insight Virtual Summit (2027) \u2014 Deadline: November 6, 2026 (5:00 PM ET)",
-"location": "",
-"link": "https://jobs.ashbyhq.com/insight-partners/0addd648-adab-4dfd-9d77-152f1cc2b533",
 "posted": ""
 },
 {
@@ -482,15 +366,6 @@
 "detail": "Career Prep (Class of 2029) \u2014 Deadline: January 15, 2027 (11:59 PM EST); SWE/Technology/Corporate Priority November 1, 2026",
 "location": "",
 "link": "https://mlt.smapply.org/prog/careerprep2029_application/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Weiss Asset Management",
-"detail": "Underclassmen Fellowship \u2014 January 2027 \u2014 Deadline: October 16, 2026 at 5:00 PM EDT",
-"location": "",
-"link": "https://job-boards.greenhouse.io/weissassetmanagement/jobs/8831639002",
 "posted": ""
 },
 {
@@ -551,15 +426,6 @@
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Susquehanna",
-"detail": "Discovery \u2014 Growth Equity (2027) \u2014 Deadline: Not published (live application)",
-"location": "",
-"link": "https://careers.sig.com/jobs/11191?lang=en-us",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Susquehanna",
 "detail": "Discovery \u2014 Operations (2027) \u2014 Deadline: Not published (live application)",
 "location": "",
 "link": "https://careers.sig.com/jobs/11264?lang=en-us",
@@ -587,9 +453,9 @@
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Plante Moran",
-"detail": "2027 Expo \u2014 Summer Student Leadership Program \u2014 Deadline: No deadline published; live job-specific application",
+"detail": "2027 Expo \u2014 Summer Student Leadership Program \u2014 Deadline: No deadline published (applications accepted on an ongoing basis; Workday posting end date March 31, 2",
 "location": "",
-"link": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Expo---Summer-Student-Leadership-Program_JR-03225-1/apply",
+"link": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Expo---Summer-Student-Leadership-Program_JR-03362/apply",
 "posted": ""
 },
 {
@@ -692,66 +558,264 @@
 "posted": ""
 },
 {
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Coaction Specialty Insurance",
+"detail": "Summer Externship Program 2027 (Current college sophomores on track to graduate May 2029; 3.0+ GPA; two-day onsite introduction to property & casualty insurance",
+"location": "",
+"link": "https://coaction.wd1.myworkdayjobs.com/Coaction/job/Morristown-NJ/Summer-Externship-Program--Sophomores-Rising-Juniors-_JR101013",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "IMC Trading",
+"detail": "2027 Launchpad \u2014 Quant Trading Program, Chicago (Second-year undergraduates in penultimate year during Summer 2028, i.e. graduating September 2028\u2013July 2029; qu",
+"location": "",
+"link": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "IMC Trading",
+"detail": "2027 Launchpad \u2014 Software Engineer Program, Chicago (Second-year undergraduates in penultimate year during Summer 2028, i.e. graduating September 2028\u2013July 2029",
+"location": "",
+"link": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Macfarlanes",
+"detail": "First Year Insight Scheme 2027 (First-year students on a three-year degree or second-year students on a four-year degree; any discipline; UK right to work requi",
+"location": "",
+"link": "https://apply.candidats.io/267c1af6-28a4-4634-8fdf-34cd677ae806",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Simmons & Simmons",
+"detail": "Spring Insight Scheme 2027 \u2014 London (First-year law and non-law students, or penultimate-year non-law students; paid \u00a3150 for the two days; April 20\u201321, 2027; t",
+"location": "",
+"link": "https://apply.candidats.io/ea47759b-1dd4-4f95-801e-e2b03d86279a",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Addleshaw Goddard",
+"detail": "Insight Days 2027 \u2014 Virtual plus In-Person London, Manchester and Edinburgh (England track: first-year law or first-/second-year non-law students; Ireland track",
+"location": "",
+"link": "https://joinus.addleshawgoddard.com/jobs/2027-virtual-insight-day-london-england-united-kingdom-dublin-county-dublin-ireland-edinburgh-scotland-glasgow-leeds-manchester",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Covington & Burling",
+"detail": "CovInsights 2027 \u2014 London (First-year law students and second-year non-law students not yet eligible for vacation schemes; two-day interactive programme, April ",
+"location": "",
+"link": "https://apply.candidats.io/a6a9131c-f4a0-4e83-bf4b-cf65afc8e8c7",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Bristows",
+"detail": "1st Year IP Workshop (Online) \u2014 June 11, 2027 (First-year undergraduates; any degree discipline; one-day intellectual property law workshop; online application ",
+"location": "",
+"link": "https://bristows.grad.allhires.com/app/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Willkie Farr & Gallagher",
+"detail": "London First-Year Open Day, Spring 2027 (First-year law students or second-year non-law students; in-person day at London office, April 14, 2027: firm overview,",
+"location": "",
+"link": "https://apply.candidats.io/e3fc7ddc-c013-48f2-894c-d860f7c7134b",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Mayer Brown",
+"detail": "London First Year Insight Event (Virtual) \u2014 April 21, 2027 (Exclusively first-year law students and penultimate-year non-law students \u2014 non-law students in thei",
+"location": "",
+"link": "https://mayerbrown.grad.allhires.com/app/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Freshfields",
+"detail": "UK First Years Insight Scheme 2027 (First-year undergraduates only, any degree discipline; second-years on four-year courses not eligible; unpaid; two days, Apr",
+"location": "",
+"link": "https://apply.candidats.io/690310eb-7ada-4577-9c2d-a11056e261a9",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Osborne Clarke",
+"detail": "Insight Scheme \u2014 April 2027, Bristol, London or Reading (First-year law and second-year non-law students; two days over the Easter break, mix of virtual and in-",
+"location": "",
+"link": "https://apply.candidats.io/7369fe72-8908-46dc-94cf-1c8279953bfa",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Fidelity International",
+"detail": "2027 Spring Insight Programme \u2014 London (First-year students on a 3-year degree or second-year students on a 4-year degree, graduating 2029; any degree subject; ",
+"location": "",
+"link": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1451-2027-Spring-Insight-Programme-London-UK/en-GB",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "University at Buffalo \u2014 Startup and Innovation Collaboratory",
+"detail": "WNY Sophomore Externship Experience (SEE) \u2014 Summer 2027 (College sophomores; apply via UB Scholarship Portal with UBIT login; U.S. citizens or permanent residen",
+"location": "",
+"link": "https://buffalo.academicworks.com/opportunities/25428",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Tulane University School of Medicine \u2014 Department of Surgery",
+"detail": "IMPRESS (Introduction to the Medical Profession: a Rotation to Empower Students), Summer 2027 (Students Who Have Completed Their Freshman or Sophomore Year of C",
+"location": "",
+"link": "https://tulane.co1.qualtrics.com/jfe/form/SV_cJaj04IwGSPiTuC",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Linklaters",
+"detail": "Pathfinder Programme 2027 (First-Year Undergraduates on a Three-Year Degree, or Second-Years on a Four-Year Degree; Any Degree; UK or Irish University) \u2014 Deadli",
+"location": "",
+"link": "https://apply.candidats.io/acc14034-e286-430a-9770-79afb7190b13",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "GSA Capital",
+"detail": "General Trading & Technology Insight Programme 2027 (First-Year Undergraduate or Postgraduate STEM Students at Any University Worldwide; Second-Years Considered",
+"location": "",
+"link": "https://job-boards.greenhouse.io/gsacapital/jobs/8870173002",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "RPC (Reynolds Porter Chamberlain)",
+"detail": "Virtual First Year Workshop 2027 (First-Year Law Students, or Second Year of a Four-Year Law Degree; Non-Law Students Must Be in Their Penultimate Year) \u2014 Deadl",
+"location": "",
+"link": "https://fsr.cvmailuk.com/rpc/main.cfm?page=jobSpecific&jobId=78917",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "AQR Capital Management",
+"detail": "AQR Discovery \u2014 Early Engagement Program (2027) \u2014 Deadline: No deadline published (live application)",
+"location": "",
+"link": "https://careers.aqr.com/jobs/open-positions/greenwich-ct/aqr-discovery-early-engagement-program/8477645?gh_jid=8477645",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "PwC UK",
+"detail": "Black Talent in Business Programme, Spring 2027 (Black undergraduate students; First Year of Any Undergraduate Degree or Second Year of a Four-Year Degree; Any ",
+"location": "",
+"link": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?keywords=Black%20Talent%20in%20Business",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "PwC UK",
+"detail": "Advancing Social Mobility Programme, Spring 2027 (Students from Lower Socio-Economic Backgrounds; First Year of Any Undergraduate Degree or Second Year of a Fou",
+"location": "",
+"link": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?keywords=Advancing%20Social%20Mobility",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Hudson River Trading",
+"detail": "Explore HRT 2027 (Full-Time Students in Their First 1\u20132 Years of University; Maths, CS, Statistics, Physics or Related; High Proficiency in C++ or Python; Trave",
+"location": "",
+"link": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Susquehanna",
+"detail": "Discovery Programme: Equity Research, 2027 (Current First- or Second-Year Students in Finance/Commerce, Economics, Maths, Actuarial, CS, Statistics or Engineeri",
+"location": "",
+"link": "https://careers.sig.com/jobs/11573?lang=en-us",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Susquehanna",
+"detail": "Discovery Programme: Macro Analyst, 2027 (Current First- or Second-Year Students in Finance/Commerce, Economics, Maths, Actuarial, CS, Statistics or Engineering",
+"location": "",
+"link": "https://careers.sig.com/jobs/13862?lang=en-us",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Susquehanna",
+"detail": "Discovery Programme: Quantitative Trading & Quantitative Strategy Development, 2027 (Current Second-Year Students of a Three- or Four-Year Degree, or Third Year",
+"location": "",
+"link": "https://careers.sig.com/jobs/11203?lang=en-us",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Morgan Stanley",
+"detail": "2027 Spring Insight: Operations (Glasgow) (First- and Second-Year University Students; In-Person Event in the Operations Division; April 6, 2027, 15:00\u201317:00; R",
+"location": "",
+"link": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22398-2027-Spring-Insight-Operations-Glasgow/en-GB",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Morgan Stanley",
+"detail": "2027 Spring Insight: Careers Across Finance, Risk & Business Services (Glasgow) (First- and Second-Year University Students; In-Person Event in the Finance, Ris",
+"location": "",
+"link": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22388-2027-Spring-Insight-Careers-Across-Finance-Risk-Business-Services-Glasgow/en-GB",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Dechert",
+"detail": "First Year Insight Day \u2014 February 2027 (First Year of a Law Degree, or First or Second Year of a Non-Law Degree; Practice-Area Sessions, Networking with Trainee",
+"location": "",
+"link": "https://dechert.app.candidats.io/roles",
+"posted": ""
+},
+{
 "section": "Ambassador Programs",
 "name": "\u2705 OPEN]",
 "org": "Word of Life Bible Institute",
 "detail": "Student Ambassador Scholarship \u2014 2027\u20132028 \u2014 Deadline: Not published for this ambassador application (live form)",
 "location": "",
 "link": "https://wordoflife.formstack.com/forms/student_ambassador_application",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Dartmouth College / Thayer School of Engineering",
-"detail": "Early Research Access in the Sciences (ERAS) / First Year Research in Engineering Experience (FYREE), Winter\u2013Spring 2027 \u2014 Deadline: Faculty interviews: October",
-"location": "",
-"link": "https://dartmouth.co1.qualtrics.com/jfe/form/SV_7ady3pMc5zVZk2O",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "University of North Carolina Wilmington",
-"detail": "First-Year Research Experience (FYRE), Spring 2027 \u2014 Deadline: October 29, 2026 at 5:00 PM (time zone not published)",
-"location": "",
-"link": "https://uncw.infoready4.com/#freeformCompetitionDetail/2035438",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Penn State / NASA Pennsylvania Space Grant Consortium",
-"detail": "Undergraduate Research Internship Program (URIP), 2027 \u2014 Deadline: November 1, 2026 (time zone not published)",
-"location": "",
-"link": "https://spacegrant.net/apps/pas2",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "University of Florida \u2014 Center for Undergraduate Research",
-"detail": "Emerging Scholars Program (2027) \u2014 Deadline: November 1, 2026, 11:59pm (timezone not stated)",
-"location": "",
-"link": "https://forms.gle/uiDgGkbKf6DRD5Hu5",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Barry Goldwater Scholarship & Excellence in Education Foundation",
-"detail": "Goldwater Summer Research Internship (2027) \u2014 Deadline: Nov 2, 2026",
-"location": "",
-"link": "https://www.goldwaterinternship.gov/intern-application",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\u2705 OPEN]",
-"org": "Stanford University \u2014 Public Humanities",
-"detail": "Humanities Research Intensive (Spring Break 2027) \u2014 Deadline: Nov 2, 2026, 11:59pm",
-"location": "",
-"link": "https://stanforduniversity.qualtrics.com/jfe/form/SV_8dMX0nvf5yBVy8C",
 "posted": ""
 },
 {
@@ -802,64 +866,28 @@
 {
 "section": "Underclassmen Research Programs",
 "name": "\u2705 OPEN]",
-"org": "Princeton University / Office of Undergraduate Research",
-"detail": "ReMatch Research Mentorship \u2014 Academic Year 2026\u20132027 \u2014 Deadline: Current mentee signup deadline not published; provider says registration typically closes in e",
+"org": "William & Mary \u2014 Charles Center / Monroe Scholars",
+"detail": "First-Year Monroe Scholars Summer Research Grant \u2014 Summer 2027 (Current First-Year Monroe Scholars at William & Mary Only; Must Be Enrolled at W&M the Following",
 "location": "",
-"link": "https://ourapps.princeton.edu/signup.php",
+"link": "https://wmprograms.slideroom.com/#/permalink/program/91997/nCmREvfQa0",
+"posted": ""
+},
+{
+"section": "Underclassmen Research Programs",
+"name": "\u23f3 OPENS SOON]",
+"org": "Fred Hutch Cancer Center",
+"detail": "Pathways Undergraduate Researchers \u2014 Summer 2027 (High School Graduates Not Yet Entering Their Third Year of College; Two- or Four-Year College Students; Age 16",
+"location": "",
+"link": "https://www.fredhutch.org/en/education-training/internships/pathways-undergraduate-researchers.html",
 "posted": ""
 },
 {
 "section": "Rising Freshmen & First-Year Opportunities",
 "name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Jack Kent Cooke Foundation",
-"detail": "College Scholarship Program \u2014 Entering Fall 2027",
+"org": "Burger King Foundation / Scholarship America",
+"detail": "BK\u2120 Scholars 2027\u201328 \u2014 General Track incl. James W. McLamore WHOPPER\u00ae Scholarship (Graduating 2027 High School Seniors)",
 "location": "",
-"link": "https://apply.commonapp.org/login",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Elks National Foundation",
-"detail": "Most Valuable Student Scholarship \u2014 2027 Incoming College Cohort",
-"location": "",
-"link": "https://elks.applyists.net/ElksMVS",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "FMG Insurance",
-"detail": "FMG Agriculture Scholarship \u2014 Incoming First University Year, 2027",
-"location": "",
-"link": "https://www.fmg.co.nz/about-fmg/supporting-rural-nz/fmg-agriculture-scholarships/scholarship-form",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "The College of Wooster",
-"detail": "Music Scholarships \u2014 Incoming First-Year Performance/Composition Tracks, Fall 2027",
-"location": "",
-"link": "https://connect.wooster.edu/register/?id=4371ab01-f453-45c9-931b-45ba6acd16e7",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Montana State University Honors College",
-"detail": "Presidential Scholarship \u2014 Incoming First-Year Students, Fall 2027",
-"location": "",
-"link": "https://montana.academicworks.com/opportunities/30968",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "Hagan Scholarship Foundation",
-"detail": "Hagan Scholarship \u2014 Incoming College Freshmen, 2027\u20132028",
-"location": "",
-"link": "https://fs28.formsite.com/DanHagan/zamqld4dle/signup",
+"link": "https://sai-bktr.saiapply.org/program/sai-burgerking/info?cycleId=1CfWHvchq8XmLGE9eeJsK1",
 "posted": ""
 },
 {
@@ -928,15 +956,6 @@
 {
 "section": "Rising Freshmen & First-Year Opportunities",
 "name": "\u2705 OPEN]",
-"org": "Western Kentucky University",
-"detail": "Potter College Creative Arts Scholarship \u2014 Incoming Freshman Creative Writing Track (2027\u201328)",
-"location": "",
-"link": "https://www.wku.edu/english/pccas-cw.php",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
 "org": "James Madison University",
 "detail": "School of Media Arts and Design Incoming First-Year Journalism Scholarships (Fall 2027)",
 "location": "",
@@ -986,6 +1005,87 @@
 "detail": "Anne Hardy Art Scholarship \u2014 Incoming First-Year Students, Fall 2027",
 "location": "",
 "link": "https://apply.carrollu.edu/register/art-photography-27",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "West Virginia University \u2014 Health Careers Opportunity Program (HCOP)",
+"detail": "Happen Program \u2014 Summer 2027 (Incoming College Freshmen / Recent High School Graduates Entering WVU in Fall 2027; West Virginia Residents; U.S. Citizens; Must M",
+"location": "",
+"link": "https://redcap.link/HAPPEN22",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Ronald Reagan Presidential Foundation & Institute",
+"detail": "GE-Reagan Foundation Scholarship Program 2027",
+"location": "",
+"link": "https://apply.mykaleidoscope.com/program/GEReagan2027Scholarship",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Jackie Robinson Foundation",
+"detail": "JRF Scholarship \u2014 2027 Incoming Scholars",
+"location": "",
+"link": "https://connect.jackierobinson.org/apply/?sr=2b0e2158-b8d1-42d8-bf59-cb30db9eb796",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "University of Memphis \u2014 College of Education",
+"detail": "Drs. Sunita & Manoj Jain Education Scholarship \u2014 Incoming Fall 2027 Teacher-Education Freshmen ($10,000/year, renewable up to 3 more years with a 3.0 GPA; one r",
+"location": "",
+"link": "https://memphis.academicworks.com/opportunities/31039",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Sam Houston State University \u2014 College of Criminal Justice",
+"detail": "50th Anniversary Freshman Academic Endowed Scholarship \u2014 Incoming Fall 2027 Criminal Justice / Victim Studies Freshmen ($1,000; academically outstanding incomin",
+"location": "",
+"link": "https://shsu.academicworks.com/opportunities/46724",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "University of Nebraska at Omaha \u2014 Journalism",
+"detail": "Hartman Memorial & Gunnar Horn Journalism Talent Scholarships \u2014 Incoming Fall 2027 Journalism Freshmen (amounts vary; Gunnar Horn renews for up to four years wi",
+"location": "",
+"link": "https://unomaha.academicworks.com/opportunities/20543",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Salisbury University Foundation",
+"detail": "Brunkhorst Nursing ($800, renewable up to 8 semesters with GPA 2.5) & Cooper Honors Nursing ($1,600, Clarke Honors College admits only, GPA 3.0 to renew) \u2014 Inco",
+"location": "",
+"link": "https://salisbury.academicworks.com/opportunities/6822",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Eastern Illinois University \u2014 School of Business",
+"detail": "Gene and Dee (Carpenter) McDivitt Accounting Scholarship \u2014 Incoming Fall 2027 Accounting Freshmen (amount varies; full-time; HS GPA 3.5+ and/or top 10% of class",
+"location": "",
+"link": "https://eiu.academicworks.com/opportunities/21629",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "The Vegetarian Resource Group",
+"detail": "VRG College Scholarships \u2014 Graduating High School Seniors, Spring 2027",
+"location": "",
+"link": "https://www.vrg.org/student/scholar.htm",
 "posted": ""
 },
 {
@@ -1956,180 +2056,36 @@
 },
 {
 "section": "Underclassmen Internships",
-"name": "Systems Engineering Intern II \u2014 Summer 2027 (Current Sophomores; Complete 2nd Undergraduate Year Before Summer 2027; EE/",
-"org": "BAE Systems",
+"name": "Civil Engineering Micro-Internship \u2014 Summer 2027 (8 Weeks; Built for Freshman and Sophomore Engineering Students; Civil/",
+"org": "HNTB",
 "detail": "\u2705 OPEN]",
-"location": "Nashua / Hudson / Manchester / Merrimack, NH (on-site)",
-"link": "https://jobs.baesystems.com/global/en/job/128225BR/Systems-Engineering-Intern-II-Summer-2027-NH-Onsite",
-"posted": "Oct 13, 2026"
+"location": "Dallas, TX / Plano, TX (in-person)",
+"link": "https://hntb.wd5.myworkdayjobs.com/HNTB_University_Careers/job/Dallas-TX/Civil-Engineering-Micro-Internship--Summer-2027-_R-31595",
+"posted": "Dec 12, 2026"
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Girls Who Invest",
-"detail": "GWI Scholars Program (2027) \u2014 Deadline: October 15, 2026 (11:59 PM Local Time)",
+"org": "Aetna / CVS Health",
+"detail": "Virtual Underwriting Externship \u2014 Intro to Insurance & Underwriting, Winter 2027 (Undergraduates with sophomore standing; December 2028\u2013May 2029 graduation; unp",
 "location": "",
-"link": "https://apply.girlswhoinvest.org/register/?id=c237d6ee-c63f-42e8-bdc0-96191a986b11",
+"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Aetna-CVS-Health-Virtual-Underwriting-Externship-Program---Intro-to-Insurance---Underwriting_R1086685",
 "posted": ""
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\ud83d\udd25 CLOSING SOON]",
-"org": "JPMorganChase",
-"detail": "Investment Banking & Markets Insights Program (December 2026) \u2014 Deadline: October 15, 2026 (12:00 PM ET)",
+"org": "HSBC UK",
+"detail": "Sheffield Tech Insight Programme (2027) \u2014 Deadline: December 18, 2026 (rolling review; may close early)",
 "location": "",
-"link": "https://jpmc.recsolu.com/app/collect/event/PmuqzKf0GsBN1KG_vpKrBA",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Stifel",
-"detail": "Emerging Leaders Webinar (October 2026) \u2014 Deadline: October 14, 2026 (11:59 PM EST, as published)",
-"location": "",
-"link": "https://stifel.zoom.us/webinar/register/WN_oQfCtXbuRFyk6q6OMmBCEQ",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Blackstone",
-"detail": "EMEA Future Leaders Spring Insight Programme (2027) \u2014 Deadline: Oct 16, 2026",
-"location": "",
-"link": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/London/XMLNAME-2027-EMEA-Future-Leaders-Spring-Insight-Programme_45529",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "University of Minnesota Twin Cities \u2014 Pre-Health Student Resource Center",
-"detail": "Health Profession Pathways \u2014 Spring 2027 First-Year Cohort \u2014 Deadline: October 21, 2026 (time and time zone not published)",
-"location": "",
-"link": "https://umn.qualtrics.com/jfe/form/SV_5o8Kt7VGpCPQ4TQ",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "KeyBanc Capital Markets",
-"detail": "Investment Banking Sophomore Series (2027) \u2014 Deadline: October 30, 2026",
-"location": "",
-"link": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=5a2KjEEc3kGOoxie4rSBs4AXk6c5n19OhIGoCOjEsZ9URTI1QUw2SjNZWElBVEhXUDFBSTUxTUJOWiQlQCN0PWcu&route=shorturl",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Johns Hopkins University \u2014 Life Design Lab",
-"detail": "BioTech Engineering Internship Academy (Spring 2027) \u2014 Deadline: Oct 30, 2026",
-"location": "",
-"link": "https://jh.qualtrics.com/jfe/form/SV_ey6RVne03xbh3Zc",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Jane Street",
-"detail": "FOCUS \u2014 London (2027) \u2014 Deadline: November 8, 2026 (11:59 PM GMT)",
-"location": "",
-"link": "https://www.janestreet.com/apply-focus-ldn/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Jane Street",
-"detail": "FOCUS \u2014 New York (2027) \u2014 Deadline: November 15, 2026 (11:59 PM EST)",
-"location": "",
-"link": "https://www.janestreet.com/apply-focus-nyc/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Point72",
-"detail": "Academy Spring Insight Programme \u2014 UK (2027) \u2014 Deadline: Nov 15, 2026, 11:59pm UTC",
-"location": "",
-"link": "https://job-boards.greenhouse.io/point72/jobs/8845395002?gh_jid=8845395002",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Susquehanna",
-"detail": "Discovery \u2014 Trading System Engineer (2027) \u2014 Deadline: November 16, 2026",
-"location": "",
-"link": "https://careers.sig.com/jobs/11491?lang=en-us",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Susquehanna",
-"detail": "Discovery \u2014 Quantitative Trading & Strategy Development (2027) \u2014 Deadline: November 16, 2026",
-"location": "",
-"link": "https://careers.sig.com/jobs/11148?lang=en-us",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Susquehanna",
-"detail": "Discovery \u2014 Equity + Macro Research (2027) \u2014 Deadline: November 16, 2026",
-"location": "",
-"link": "https://careers.sig.com/jobs/11150?lang=en-us",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Lincoln International",
-"detail": "Women in Finance Workshop (2026) \u2014 Deadline: Oct 30, 2026",
-"location": "",
-"link": "https://www.lincolninternational.com/greenhouse/?gh_jid=8169633",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Bain Capital",
-"detail": "Investors of Tomorrow \u2014 Boston (November 2026) \u2014 Deadline: October 25, 2026 (11:59 PM EST, as published)",
-"location": "",
-"link": "https://baincapital.wd1.myworkdayjobs.com/External_Public/job/Boston/Bain-Capital-Investors-of-Tomorrow---November-December-2026_REQ_108406",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Lincoln International",
-"detail": "Sophomore Job Shadow Program (2026) \u2014 Deadline: Oct 30, 2026",
-"location": "",
-"link": "https://www.lincolninternational.com/greenhouse/?gh_jid=8170413",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Baird",
-"detail": "Women in Equity Research Event (2026) \u2014 Deadline: Oct 15, 2026",
-"location": "",
-"link": "https://flows.beamery.com/httpwwwrwbairdcom/baird-women-in-equity-research-event-(virtual)",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Houlihan Lokey",
-"detail": "Investment Banking Insight Day \u2014 Corporate Finance (2026) \u2014 Deadline: Oct 19, 2026",
-"location": "",
-"link": "https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/XMLNAME-2026-Houlihan-Lokey-Investment-Banking-Insight-Day_R3628",
+"link": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/",
 "posted": ""
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Optiver",
-"detail": "FutureFocus: Quants (2027) \u2014 Deadline: December 6, 2026 (UK/Ireland) / February 1, 2027 (EU), 23:59 CET",
+"detail": "FutureFocus: Quants (2027) \u2014 Deadline: February 1, 2027 (23:59 CET)",
 "location": "",
 "link": "https://www.optiver.com/join-us/jobs/trading/amsterdam/futurefocus-quants-2027/",
 "posted": ""
@@ -2138,18 +2094,9 @@
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Golden Apple Foundation",
-"detail": "Golden Apple Scholars \u2014 College Freshman/Sophomore Track, 2026\u201327 Application \u2014 Deadline: December 1, 2026 priority; March 1, 2027 final (time and time zone not",
+"detail": "Golden Apple Scholars \u2014 College Freshman/Sophomore Track, 2026\u201327 Application \u2014 Deadline: March 1, 2027 final (December 1, 2026 priority date has passed; time a",
 "location": "",
 "link": "https://goldenapple-38434.app451.sites.451.io/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Insight Partners",
-"detail": "Inclusion by Insight Virtual Summit (2027) \u2014 Deadline: November 6, 2026 (5:00 PM ET)",
-"location": "",
-"link": "https://jobs.ashbyhq.com/insight-partners/0addd648-adab-4dfd-9d77-152f1cc2b533",
 "posted": ""
 },
 {
@@ -2159,15 +2106,6 @@
 "detail": "Career Prep (Class of 2029) \u2014 Deadline: January 15, 2027 (11:59 PM EST); SWE/Technology/Corporate Priority November 1, 2026",
 "location": "",
 "link": "https://mlt.smapply.org/prog/careerprep2029_application/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Weiss Asset Management",
-"detail": "Underclassmen Fellowship \u2014 January 2027 \u2014 Deadline: October 16, 2026 at 5:00 PM EDT",
-"location": "",
-"link": "https://job-boards.greenhouse.io/weissassetmanagement/jobs/8831639002",
 "posted": ""
 },
 {
@@ -2228,15 +2166,6 @@
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Susquehanna",
-"detail": "Discovery \u2014 Growth Equity (2027) \u2014 Deadline: Not published (live application)",
-"location": "",
-"link": "https://careers.sig.com/jobs/11191?lang=en-us",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Susquehanna",
 "detail": "Discovery \u2014 Operations (2027) \u2014 Deadline: Not published (live application)",
 "location": "",
 "link": "https://careers.sig.com/jobs/11264?lang=en-us",
@@ -2264,9 +2193,9 @@
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Plante Moran",
-"detail": "2027 Expo \u2014 Summer Student Leadership Program \u2014 Deadline: No deadline published; live job-specific application",
+"detail": "2027 Expo \u2014 Summer Student Leadership Program \u2014 Deadline: No deadline published (applications accepted on an ongoing basis; Workday posting end date March 31, 2",
 "location": "",
-"link": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Expo---Summer-Student-Leadership-Program_JR-03225-1/apply",
+"link": "https://plantemoran.wd1.myworkdayjobs.com/pmexternalcareers/job/Southfield/XMLNAME-2027-Expo---Summer-Student-Leadership-Program_JR-03362/apply",
 "posted": ""
 },
 {
@@ -2369,66 +2298,264 @@
 "posted": ""
 },
 {
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Coaction Specialty Insurance",
+"detail": "Summer Externship Program 2027 (Current college sophomores on track to graduate May 2029; 3.0+ GPA; two-day onsite introduction to property & casualty insurance",
+"location": "",
+"link": "https://coaction.wd1.myworkdayjobs.com/Coaction/job/Morristown-NJ/Summer-Externship-Program--Sophomores-Rising-Juniors-_JR101013",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "IMC Trading",
+"detail": "2027 Launchpad \u2014 Quant Trading Program, Chicago (Second-year undergraduates in penultimate year during Summer 2028, i.e. graduating September 2028\u2013July 2029; qu",
+"location": "",
+"link": "https://job-boards.eu.greenhouse.io/imc/jobs/5040483101",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "IMC Trading",
+"detail": "2027 Launchpad \u2014 Software Engineer Program, Chicago (Second-year undergraduates in penultimate year during Summer 2028, i.e. graduating September 2028\u2013July 2029",
+"location": "",
+"link": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Macfarlanes",
+"detail": "First Year Insight Scheme 2027 (First-year students on a three-year degree or second-year students on a four-year degree; any discipline; UK right to work requi",
+"location": "",
+"link": "https://apply.candidats.io/267c1af6-28a4-4634-8fdf-34cd677ae806",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Simmons & Simmons",
+"detail": "Spring Insight Scheme 2027 \u2014 London (First-year law and non-law students, or penultimate-year non-law students; paid \u00a3150 for the two days; April 20\u201321, 2027; t",
+"location": "",
+"link": "https://apply.candidats.io/ea47759b-1dd4-4f95-801e-e2b03d86279a",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Addleshaw Goddard",
+"detail": "Insight Days 2027 \u2014 Virtual plus In-Person London, Manchester and Edinburgh (England track: first-year law or first-/second-year non-law students; Ireland track",
+"location": "",
+"link": "https://joinus.addleshawgoddard.com/jobs/2027-virtual-insight-day-london-england-united-kingdom-dublin-county-dublin-ireland-edinburgh-scotland-glasgow-leeds-manchester",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Covington & Burling",
+"detail": "CovInsights 2027 \u2014 London (First-year law students and second-year non-law students not yet eligible for vacation schemes; two-day interactive programme, April ",
+"location": "",
+"link": "https://apply.candidats.io/a6a9131c-f4a0-4e83-bf4b-cf65afc8e8c7",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Bristows",
+"detail": "1st Year IP Workshop (Online) \u2014 June 11, 2027 (First-year undergraduates; any degree discipline; one-day intellectual property law workshop; online application ",
+"location": "",
+"link": "https://bristows.grad.allhires.com/app/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Willkie Farr & Gallagher",
+"detail": "London First-Year Open Day, Spring 2027 (First-year law students or second-year non-law students; in-person day at London office, April 14, 2027: firm overview,",
+"location": "",
+"link": "https://apply.candidats.io/e3fc7ddc-c013-48f2-894c-d860f7c7134b",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Mayer Brown",
+"detail": "London First Year Insight Event (Virtual) \u2014 April 21, 2027 (Exclusively first-year law students and penultimate-year non-law students \u2014 non-law students in thei",
+"location": "",
+"link": "https://mayerbrown.grad.allhires.com/app/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Freshfields",
+"detail": "UK First Years Insight Scheme 2027 (First-year undergraduates only, any degree discipline; second-years on four-year courses not eligible; unpaid; two days, Apr",
+"location": "",
+"link": "https://apply.candidats.io/690310eb-7ada-4577-9c2d-a11056e261a9",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Osborne Clarke",
+"detail": "Insight Scheme \u2014 April 2027, Bristol, London or Reading (First-year law and second-year non-law students; two days over the Easter break, mix of virtual and in-",
+"location": "",
+"link": "https://apply.candidats.io/7369fe72-8908-46dc-94cf-1c8279953bfa",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Fidelity International",
+"detail": "2027 Spring Insight Programme \u2014 London (First-year students on a 3-year degree or second-year students on a 4-year degree, graduating 2029; any degree subject; ",
+"location": "",
+"link": "https://fidelityinternational.tal.net/vx/lang-en-GB/mobile-0/brand-5/candidate/so/pm/1/pl/1/opp/1451-2027-Spring-Insight-Programme-London-UK/en-GB",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "University at Buffalo \u2014 Startup and Innovation Collaboratory",
+"detail": "WNY Sophomore Externship Experience (SEE) \u2014 Summer 2027 (College sophomores; apply via UB Scholarship Portal with UBIT login; U.S. citizens or permanent residen",
+"location": "",
+"link": "https://buffalo.academicworks.com/opportunities/25428",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Tulane University School of Medicine \u2014 Department of Surgery",
+"detail": "IMPRESS (Introduction to the Medical Profession: a Rotation to Empower Students), Summer 2027 (Students Who Have Completed Their Freshman or Sophomore Year of C",
+"location": "",
+"link": "https://tulane.co1.qualtrics.com/jfe/form/SV_cJaj04IwGSPiTuC",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Linklaters",
+"detail": "Pathfinder Programme 2027 (First-Year Undergraduates on a Three-Year Degree, or Second-Years on a Four-Year Degree; Any Degree; UK or Irish University) \u2014 Deadli",
+"location": "",
+"link": "https://apply.candidats.io/acc14034-e286-430a-9770-79afb7190b13",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "GSA Capital",
+"detail": "General Trading & Technology Insight Programme 2027 (First-Year Undergraduate or Postgraduate STEM Students at Any University Worldwide; Second-Years Considered",
+"location": "",
+"link": "https://job-boards.greenhouse.io/gsacapital/jobs/8870173002",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "RPC (Reynolds Porter Chamberlain)",
+"detail": "Virtual First Year Workshop 2027 (First-Year Law Students, or Second Year of a Four-Year Law Degree; Non-Law Students Must Be in Their Penultimate Year) \u2014 Deadl",
+"location": "",
+"link": "https://fsr.cvmailuk.com/rpc/main.cfm?page=jobSpecific&jobId=78917",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "AQR Capital Management",
+"detail": "AQR Discovery \u2014 Early Engagement Program (2027) \u2014 Deadline: No deadline published (live application)",
+"location": "",
+"link": "https://careers.aqr.com/jobs/open-positions/greenwich-ct/aqr-discovery-early-engagement-program/8477645?gh_jid=8477645",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "PwC UK",
+"detail": "Black Talent in Business Programme, Spring 2027 (Black undergraduate students; First Year of Any Undergraduate Degree or Second Year of a Four-Year Degree; Any ",
+"location": "",
+"link": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?keywords=Black%20Talent%20in%20Business",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "PwC UK",
+"detail": "Advancing Social Mobility Programme, Spring 2027 (Students from Lower Socio-Economic Backgrounds; First Year of Any Undergraduate Degree or Second Year of a Fou",
+"location": "",
+"link": "https://jobs.pwc.co.uk/earlycareers/uk/en/search-results?keywords=Advancing%20Social%20Mobility",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Hudson River Trading",
+"detail": "Explore HRT 2027 (Full-Time Students in Their First 1\u20132 Years of University; Maths, CS, Statistics, Physics or Related; High Proficiency in C++ or Python; Trave",
+"location": "",
+"link": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=8447676",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Susquehanna",
+"detail": "Discovery Programme: Equity Research, 2027 (Current First- or Second-Year Students in Finance/Commerce, Economics, Maths, Actuarial, CS, Statistics or Engineeri",
+"location": "",
+"link": "https://careers.sig.com/jobs/11573?lang=en-us",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Susquehanna",
+"detail": "Discovery Programme: Macro Analyst, 2027 (Current First- or Second-Year Students in Finance/Commerce, Economics, Maths, Actuarial, CS, Statistics or Engineering",
+"location": "",
+"link": "https://careers.sig.com/jobs/13862?lang=en-us",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Susquehanna",
+"detail": "Discovery Programme: Quantitative Trading & Quantitative Strategy Development, 2027 (Current Second-Year Students of a Three- or Four-Year Degree, or Third Year",
+"location": "",
+"link": "https://careers.sig.com/jobs/11203?lang=en-us",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Morgan Stanley",
+"detail": "2027 Spring Insight: Operations (Glasgow) (First- and Second-Year University Students; In-Person Event in the Operations Division; April 6, 2027, 15:00\u201317:00; R",
+"location": "",
+"link": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22398-2027-Spring-Insight-Operations-Glasgow/en-GB",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Morgan Stanley",
+"detail": "2027 Spring Insight: Careers Across Finance, Risk & Business Services (Glasgow) (First- and Second-Year University Students; In-Person Event in the Finance, Ris",
+"location": "",
+"link": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22388-2027-Spring-Insight-Careers-Across-Finance-Risk-Business-Services-Glasgow/en-GB",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\u2705 OPEN]",
+"org": "Dechert",
+"detail": "First Year Insight Day \u2014 February 2027 (First Year of a Law Degree, or First or Second Year of a Non-Law Degree; Practice-Area Sessions, Networking with Trainee",
+"location": "",
+"link": "https://dechert.app.candidats.io/roles",
+"posted": ""
+},
+{
 "section": "Ambassador Programs",
 "name": "\u2705 OPEN]",
 "org": "Word of Life Bible Institute",
 "detail": "Student Ambassador Scholarship \u2014 2027\u20132028 \u2014 Deadline: Not published for this ambassador application (live form)",
 "location": "",
 "link": "https://wordoflife.formstack.com/forms/student_ambassador_application",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Dartmouth College / Thayer School of Engineering",
-"detail": "Early Research Access in the Sciences (ERAS) / First Year Research in Engineering Experience (FYREE), Winter\u2013Spring 2027 \u2014 Deadline: Faculty interviews: October",
-"location": "",
-"link": "https://dartmouth.co1.qualtrics.com/jfe/form/SV_7ady3pMc5zVZk2O",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "University of North Carolina Wilmington",
-"detail": "First-Year Research Experience (FYRE), Spring 2027 \u2014 Deadline: October 29, 2026 at 5:00 PM (time zone not published)",
-"location": "",
-"link": "https://uncw.infoready4.com/#freeformCompetitionDetail/2035438",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Penn State / NASA Pennsylvania Space Grant Consortium",
-"detail": "Undergraduate Research Internship Program (URIP), 2027 \u2014 Deadline: November 1, 2026 (time zone not published)",
-"location": "",
-"link": "https://spacegrant.net/apps/pas2",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "University of Florida \u2014 Center for Undergraduate Research",
-"detail": "Emerging Scholars Program (2027) \u2014 Deadline: November 1, 2026, 11:59pm (timezone not stated)",
-"location": "",
-"link": "https://forms.gle/uiDgGkbKf6DRD5Hu5",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Barry Goldwater Scholarship & Excellence in Education Foundation",
-"detail": "Goldwater Summer Research Internship (2027) \u2014 Deadline: Nov 2, 2026",
-"location": "",
-"link": "https://www.goldwaterinternship.gov/intern-application",
-"posted": ""
-},
-{
-"section": "Underclassmen Research Programs",
-"name": "\u2705 OPEN]",
-"org": "Stanford University \u2014 Public Humanities",
-"detail": "Humanities Research Intensive (Spring Break 2027) \u2014 Deadline: Nov 2, 2026, 11:59pm",
-"location": "",
-"link": "https://stanforduniversity.qualtrics.com/jfe/form/SV_8dMX0nvf5yBVy8C",
 "posted": ""
 },
 {
@@ -2479,64 +2606,28 @@
 {
 "section": "Underclassmen Research Programs",
 "name": "\u2705 OPEN]",
-"org": "Princeton University / Office of Undergraduate Research",
-"detail": "ReMatch Research Mentorship \u2014 Academic Year 2026\u20132027 \u2014 Deadline: Current mentee signup deadline not published; provider says registration typically closes in e",
+"org": "William & Mary \u2014 Charles Center / Monroe Scholars",
+"detail": "First-Year Monroe Scholars Summer Research Grant \u2014 Summer 2027 (Current First-Year Monroe Scholars at William & Mary Only; Must Be Enrolled at W&M the Following",
 "location": "",
-"link": "https://ourapps.princeton.edu/signup.php",
+"link": "https://wmprograms.slideroom.com/#/permalink/program/91997/nCmREvfQa0",
+"posted": ""
+},
+{
+"section": "Underclassmen Research Programs",
+"name": "\u23f3 OPENS SOON]",
+"org": "Fred Hutch Cancer Center",
+"detail": "Pathways Undergraduate Researchers \u2014 Summer 2027 (High School Graduates Not Yet Entering Their Third Year of College; Two- or Four-Year College Students; Age 16",
+"location": "",
+"link": "https://www.fredhutch.org/en/education-training/internships/pathways-undergraduate-researchers.html",
 "posted": ""
 },
 {
 "section": "Rising Freshmen & First-Year Opportunities",
 "name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Jack Kent Cooke Foundation",
-"detail": "College Scholarship Program \u2014 Entering Fall 2027",
+"org": "Burger King Foundation / Scholarship America",
+"detail": "BK\u2120 Scholars 2027\u201328 \u2014 General Track incl. James W. McLamore WHOPPER\u00ae Scholarship (Graduating 2027 High School Seniors)",
 "location": "",
-"link": "https://apply.commonapp.org/login",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Elks National Foundation",
-"detail": "Most Valuable Student Scholarship \u2014 2027 Incoming College Cohort",
-"location": "",
-"link": "https://elks.applyists.net/ElksMVS",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "FMG Insurance",
-"detail": "FMG Agriculture Scholarship \u2014 Incoming First University Year, 2027",
-"location": "",
-"link": "https://www.fmg.co.nz/about-fmg/supporting-rural-nz/fmg-agriculture-scholarships/scholarship-form",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "The College of Wooster",
-"detail": "Music Scholarships \u2014 Incoming First-Year Performance/Composition Tracks, Fall 2027",
-"location": "",
-"link": "https://connect.wooster.edu/register/?id=4371ab01-f453-45c9-931b-45ba6acd16e7",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Montana State University Honors College",
-"detail": "Presidential Scholarship \u2014 Incoming First-Year Students, Fall 2027",
-"location": "",
-"link": "https://montana.academicworks.com/opportunities/30968",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "Hagan Scholarship Foundation",
-"detail": "Hagan Scholarship \u2014 Incoming College Freshmen, 2027\u20132028",
-"location": "",
-"link": "https://fs28.formsite.com/DanHagan/zamqld4dle/signup",
+"link": "https://sai-bktr.saiapply.org/program/sai-burgerking/info?cycleId=1CfWHvchq8XmLGE9eeJsK1",
 "posted": ""
 },
 {
@@ -2605,15 +2696,6 @@
 {
 "section": "Rising Freshmen & First-Year Opportunities",
 "name": "\u2705 OPEN]",
-"org": "Western Kentucky University",
-"detail": "Potter College Creative Arts Scholarship \u2014 Incoming Freshman Creative Writing Track (2027\u201328)",
-"location": "",
-"link": "https://www.wku.edu/english/pccas-cw.php",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
 "org": "James Madison University",
 "detail": "School of Media Arts and Design Incoming First-Year Journalism Scholarships (Fall 2027)",
 "location": "",
@@ -2663,6 +2745,87 @@
 "detail": "Anne Hardy Art Scholarship \u2014 Incoming First-Year Students, Fall 2027",
 "location": "",
 "link": "https://apply.carrollu.edu/register/art-photography-27",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "West Virginia University \u2014 Health Careers Opportunity Program (HCOP)",
+"detail": "Happen Program \u2014 Summer 2027 (Incoming College Freshmen / Recent High School Graduates Entering WVU in Fall 2027; West Virginia Residents; U.S. Citizens; Must M",
+"location": "",
+"link": "https://redcap.link/HAPPEN22",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Ronald Reagan Presidential Foundation & Institute",
+"detail": "GE-Reagan Foundation Scholarship Program 2027",
+"location": "",
+"link": "https://apply.mykaleidoscope.com/program/GEReagan2027Scholarship",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Jackie Robinson Foundation",
+"detail": "JRF Scholarship \u2014 2027 Incoming Scholars",
+"location": "",
+"link": "https://connect.jackierobinson.org/apply/?sr=2b0e2158-b8d1-42d8-bf59-cb30db9eb796",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "University of Memphis \u2014 College of Education",
+"detail": "Drs. Sunita & Manoj Jain Education Scholarship \u2014 Incoming Fall 2027 Teacher-Education Freshmen ($10,000/year, renewable up to 3 more years with a 3.0 GPA; one r",
+"location": "",
+"link": "https://memphis.academicworks.com/opportunities/31039",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Sam Houston State University \u2014 College of Criminal Justice",
+"detail": "50th Anniversary Freshman Academic Endowed Scholarship \u2014 Incoming Fall 2027 Criminal Justice / Victim Studies Freshmen ($1,000; academically outstanding incomin",
+"location": "",
+"link": "https://shsu.academicworks.com/opportunities/46724",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "University of Nebraska at Omaha \u2014 Journalism",
+"detail": "Hartman Memorial & Gunnar Horn Journalism Talent Scholarships \u2014 Incoming Fall 2027 Journalism Freshmen (amounts vary; Gunnar Horn renews for up to four years wi",
+"location": "",
+"link": "https://unomaha.academicworks.com/opportunities/20543",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Salisbury University Foundation",
+"detail": "Brunkhorst Nursing ($800, renewable up to 8 semesters with GPA 2.5) & Cooper Honors Nursing ($1,600, Clarke Honors College admits only, GPA 3.0 to renew) \u2014 Inco",
+"location": "",
+"link": "https://salisbury.academicworks.com/opportunities/6822",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "Eastern Illinois University \u2014 School of Business",
+"detail": "Gene and Dee (Carpenter) McDivitt Accounting Scholarship \u2014 Incoming Fall 2027 Accounting Freshmen (amount varies; full-time; HS GPA 3.5+ and/or top 10% of class",
+"location": "",
+"link": "https://eiu.academicworks.com/opportunities/21629",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\u2705 OPEN]",
+"org": "The Vegetarian Resource Group",
+"detail": "VRG College Scholarships \u2014 Graduating High School Seniors, Spring 2027",
+"location": "",
+"link": "https://www.vrg.org/student/scholar.htm",
 "posted": ""
 }
 ],
