@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-17T16:56:59.999244+00:00",
+"checked_at": "2026-12-17T19:00:08.664666+00:00",
 "seen_keys": [
 "addleshaw goddard::\u2705 open]",
 "adobe::\u2705 open]",
@@ -69,6 +69,7 @@
 "databricks::student fellows program",
 "databricks::\u2705 open]",
 "dechert::\u2705 open]",
+"dechert::\ud83d\udd25 closing soon]",
 "dexcom::2027 us summer internship, early interest",
 "dimehealth ai::forward deployed engineering intern \u23f3",
 "dropbox::swe intern",
@@ -286,6 +287,7 @@
 "university of north carolina wilmington::\u2705 open]",
 "university of north carolina wilmington::\ud83d\udd25 closing soon]",
 "university of north texas / terry foundation::\u2705 open]",
+"university of north texas / terry foundation::\ud83d\udd25 closing soon]",
 "voloridge investment management::quantitative developer intern (2027)",
 "walleye capital::quant developer intern",
 "walmart / satya blends::\u2705 open]",
@@ -339,6 +341,15 @@
 "detail": "Sheffield Tech Insight Programme (2027) \u2014 Deadline: December 18, 2026 (rolling review; may close early)",
 "location": "",
 "link": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Dechert",
+"detail": "First Year Insight Day \u2014 February 2027 (First Year of a Law Degree, or First or Second Year of a Non-Law Degree; Practice-Area Sessions, Networking with Trainee",
+"location": "",
+"link": "https://dechert.app.candidats.io/roles",
 "posted": ""
 },
 {
@@ -801,15 +812,6 @@
 "posted": ""
 },
 {
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Dechert",
-"detail": "First Year Insight Day \u2014 February 2027 (First Year of a Law Degree, or First or Second Year of a Non-Law Degree; Practice-Area Sessions, Networking with Trainee",
-"location": "",
-"link": "https://dechert.app.candidats.io/roles",
-"posted": ""
-},
-{
 "section": "Ambassador Programs",
 "name": "\u2705 OPEN]",
 "org": "Word of Life Bible Institute",
@@ -892,6 +894,15 @@
 },
 {
 "section": "Rising Freshmen & First-Year Opportunities",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "University of North Texas / Terry Foundation",
+"detail": "Terry Freshman Scholarship \u2014 Fall 2027",
+"location": "",
+"link": "https://unt.jotformgov.com/262565700036857",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
 "name": "\u2705 OPEN]",
 "org": "Wayne State College",
 "detail": "Career Scholars Cooperative Education Program \u2014 Incoming Freshmen (Fall 2027)",
@@ -924,15 +935,6 @@
 "detail": "AMS First-Year Undergraduate Scholarship (2027)",
 "location": "",
 "link": "https://apply.ametsoc.org/prog/ams_first-year_undergraduate_scholarship/",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "University of North Texas / Terry Foundation",
-"detail": "Terry Freshman Scholarship \u2014 Fall 2027",
-"location": "",
-"link": "https://unt.jotformgov.com/262565700036857",
 "posted": ""
 },
 {
@@ -2083,6 +2085,15 @@
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Dechert",
+"detail": "First Year Insight Day \u2014 February 2027 (First Year of a Law Degree, or First or Second Year of a Non-Law Degree; Practice-Area Sessions, Networking with Trainee",
+"location": "",
+"link": "https://dechert.app.candidats.io/roles",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Optiver",
 "detail": "FutureFocus: Quants (2027) \u2014 Deadline: February 1, 2027 (23:59 CET)",
@@ -2541,15 +2552,6 @@
 "posted": ""
 },
 {
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Dechert",
-"detail": "First Year Insight Day \u2014 February 2027 (First Year of a Law Degree, or First or Second Year of a Non-Law Degree; Practice-Area Sessions, Networking with Trainee",
-"location": "",
-"link": "https://dechert.app.candidats.io/roles",
-"posted": ""
-},
-{
 "section": "Ambassador Programs",
 "name": "\u2705 OPEN]",
 "org": "Word of Life Bible Institute",
@@ -2632,6 +2634,15 @@
 },
 {
 "section": "Rising Freshmen & First-Year Opportunities",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "University of North Texas / Terry Foundation",
+"detail": "Terry Freshman Scholarship \u2014 Fall 2027",
+"location": "",
+"link": "https://unt.jotformgov.com/262565700036857",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
 "name": "\u2705 OPEN]",
 "org": "Wayne State College",
 "detail": "Career Scholars Cooperative Education Program \u2014 Incoming Freshmen (Fall 2027)",
@@ -2664,15 +2675,6 @@
 "detail": "AMS First-Year Undergraduate Scholarship (2027)",
 "location": "",
 "link": "https://apply.ametsoc.org/prog/ams_first-year_undergraduate_scholarship/",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "University of North Texas / Terry Foundation",
-"detail": "Terry Freshman Scholarship \u2014 Fall 2027",
-"location": "",
-"link": "https://unt.jotformgov.com/262565700036857",
 "posted": ""
 },
 {
