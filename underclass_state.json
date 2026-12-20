@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-20T20:04:28.623657+00:00",
+"checked_at": "2026-12-20T22:52:02.215756+00:00",
 "seen_keys": [
 "addleshaw goddard::\u2705 open]",
 "adobe::\u2705 open]",
@@ -92,6 +92,7 @@
 "fmg insurance::\u2705 open]",
 "fmg insurance::\ud83d\udd25 closing soon]",
 "fred hutch cancer center::\u23f3 opens soon]",
+"fred hutch cancer center::\u2705 open]",
 "freshfields::\u2705 open]",
 "gates foundation::\u2705 open]",
 "gates foundation::\ud83d\udd25 closing soon]",
@@ -352,24 +353,6 @@
 "detail": "FTTP \u2014 First-Year Trading & Technology \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
 "location": "",
 "link": "https://www.janestreet.com/apply-fttp-ldn/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Aetna / CVS Health",
-"detail": "Virtual Underwriting Externship \u2014 Intro to Insurance & Underwriting, Winter 2027 (Undergraduates with sophomore standing; December 2028\u2013May 2029 graduation; unp",
-"location": "",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Aetna-CVS-Health-Virtual-Underwriting-Externship-Program---Intro-to-Insurance---Underwriting_R1086685",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "HSBC UK",
-"detail": "Sheffield Tech Insight Programme (2027) \u2014 Deadline: December 18, 2026 (rolling review; may close early)",
-"location": "",
-"link": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/",
 "posted": ""
 },
 {
@@ -878,20 +861,11 @@
 },
 {
 "section": "Underclassmen Research Programs",
-"name": "\u23f3 OPENS SOON]",
+"name": "\u2705 OPEN]",
 "org": "Fred Hutch Cancer Center",
 "detail": "Pathways Undergraduate Researchers \u2014 Summer 2027 (High School Graduates Not Yet Entering Their Third Year of College; Two- or Four-Year College Students; Age 16",
 "location": "",
 "link": "https://www.fredhutch.org/en/education-training/internships/pathways-undergraduate-researchers.html",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Burger King Foundation / Scholarship America",
-"detail": "BK\u2120 Scholars 2027\u201328 \u2014 General Track incl. James W. McLamore WHOPPER\u00ae Scholarship (Graduating 2027 High School Seniors)",
-"location": "",
-"link": "https://sai-bktr.saiapply.org/program/sai-burgerking/info?cycleId=1CfWHvchq8XmLGE9eeJsK1",
 "posted": ""
 },
 {
@@ -2097,24 +2071,6 @@
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
-"org": "Aetna / CVS Health",
-"detail": "Virtual Underwriting Externship \u2014 Intro to Insurance & Underwriting, Winter 2027 (Undergraduates with sophomore standing; December 2028\u2013May 2029 graduation; unp",
-"location": "",
-"link": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Hartford/Aetna-CVS-Health-Virtual-Underwriting-Externship-Program---Intro-to-Insurance---Underwriting_R1086685",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "HSBC UK",
-"detail": "Sheffield Tech Insight Programme (2027) \u2014 Deadline: December 18, 2026 (rolling review; may close early)",
-"location": "",
-"link": "https://apply.careers.hsbc.com/emergingtalent/job/Sheffield-Sheffield-Tech-Insight-Programme-S1-4NB/1376923057/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
 "org": "Optiver",
 "detail": "FutureFocus: Quants (2027) \u2014 Deadline: February 1, 2027 (23:59 CET)",
 "location": "",
@@ -2618,20 +2574,11 @@
 },
 {
 "section": "Underclassmen Research Programs",
-"name": "\u23f3 OPENS SOON]",
+"name": "\u2705 OPEN]",
 "org": "Fred Hutch Cancer Center",
 "detail": "Pathways Undergraduate Researchers \u2014 Summer 2027 (High School Graduates Not Yet Entering Their Third Year of College; Two- or Four-Year College Students; Age 16",
 "location": "",
 "link": "https://www.fredhutch.org/en/education-training/internships/pathways-undergraduate-researchers.html",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\ud83d\udd25 CLOSING SOON]",
-"org": "Burger King Foundation / Scholarship America",
-"detail": "BK\u2120 Scholars 2027\u201328 \u2014 General Track incl. James W. McLamore WHOPPER\u00ae Scholarship (Graduating 2027 High School Seniors)",
-"location": "",
-"link": "https://sai-bktr.saiapply.org/program/sai-burgerking/info?cycleId=1CfWHvchq8XmLGE9eeJsK1",
 "posted": ""
 },
 {
