@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-20T14:32:23.630228+00:00",
+"checked_at": "2026-12-20T18:52:31.131400+00:00",
 "seen_keys": [
 "addleshaw goddard::\u2705 open]",
 "adobe::\u2705 open]",
@@ -338,6 +338,24 @@
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Jane Street",
+"detail": "Bridge \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
+"location": "",
+"link": "https://www.janestreet.com/apply-bridge-ldn/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Jane Street",
+"detail": "FTTP \u2014 First-Year Trading & Technology \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
+"location": "",
+"link": "https://www.janestreet.com/apply-fttp-ldn/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Aetna / CVS Health",
 "detail": "Virtual Underwriting Externship \u2014 Intro to Insurance & Underwriting, Winter 2027 (Undergraduates with sophomore standing; December 2028\u2013May 2029 graduation; unp",
@@ -379,24 +397,6 @@
 "detail": "Career Prep (Class of 2029) \u2014 Deadline: January 15, 2027 (11:59 PM EST); SWE/Technology/Corporate Priority November 1, 2026",
 "location": "",
 "link": "https://mlt.smapply.org/prog/careerprep2029_application/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Jane Street",
-"detail": "Bridge \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
-"location": "",
-"link": "https://www.janestreet.com/apply-bridge-ldn/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Jane Street",
-"detail": "FTTP \u2014 First-Year Trading & Technology \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
-"location": "",
-"link": "https://www.janestreet.com/apply-fttp-ldn/",
 "posted": ""
 },
 {
@@ -2078,6 +2078,24 @@
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Jane Street",
+"detail": "Bridge \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
+"location": "",
+"link": "https://www.janestreet.com/apply-bridge-ldn/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Jane Street",
+"detail": "FTTP \u2014 First-Year Trading & Technology \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
+"location": "",
+"link": "https://www.janestreet.com/apply-fttp-ldn/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Aetna / CVS Health",
 "detail": "Virtual Underwriting Externship \u2014 Intro to Insurance & Underwriting, Winter 2027 (Undergraduates with sophomore standing; December 2028\u2013May 2029 graduation; unp",
@@ -2119,24 +2137,6 @@
 "detail": "Career Prep (Class of 2029) \u2014 Deadline: January 15, 2027 (11:59 PM EST); SWE/Technology/Corporate Priority November 1, 2026",
 "location": "",
 "link": "https://mlt.smapply.org/prog/careerprep2029_application/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Jane Street",
-"detail": "Bridge \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
-"location": "",
-"link": "https://www.janestreet.com/apply-bridge-ldn/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Jane Street",
-"detail": "FTTP \u2014 First-Year Trading & Technology \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
-"location": "",
-"link": "https://www.janestreet.com/apply-fttp-ldn/",
 "posted": ""
 },
 {
