@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-21T19:29:05.643504+00:00",
+"checked_at": "2026-12-21T23:00:49.322951+00:00",
 "seen_keys": [
 "addleshaw goddard::\u2705 open]",
 "adobe::\u2705 open]",
@@ -47,6 +47,7 @@
 "capital one::teip",
 "career pathways initiative::\u2705 open]",
 "carroll university::\u2705 open]",
+"carroll university::\ud83d\udd25 closing soon]",
 "cava::\ud83d\udd25 closing soon]",
 "circleback::software engineering intern (summer 2027) \ud83d\udec2",
 "citadel / citadel securities::\u2705 open]",
@@ -265,6 +266,7 @@
 "the home depot::\u2705 open]",
 "the home depot::\ud83d\udd25 closing soon]",
 "the rockefeller university / cuny hunter college::\u2705 open]",
+"the rockefeller university / cuny hunter college::\ud83d\udd25 closing soon]",
 "the trade desk::software engineering intern (north america, summer 2027)",
 "the vegetarian resource group::\u2705 open]",
 "tiktok::applied scientist intern, monetization technology (phd, 2027 start)",
@@ -807,7 +809,7 @@
 },
 {
 "section": "Underclassmen Research Programs",
-"name": "\u2705 OPEN]",
+"name": "\ud83d\udd25 CLOSING SOON]",
 "org": "The Rockefeller University / CUNY Hunter College",
 "detail": "Hunter \u00d7 RockEDU Scholars (2027) \u2014 Deadline: Jan 4, 2027, 5:00pm ET (including recommendation)",
 "location": "",
@@ -875,6 +877,15 @@
 "detail": "Terry Freshman Scholarship \u2014 Fall 2027",
 "location": "",
 "link": "https://unt.jotformgov.com/262565700036857",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Carroll University",
+"detail": "Anne Hardy Art Scholarship \u2014 Incoming First-Year Students, Fall 2027",
+"location": "",
+"link": "https://apply.carrollu.edu/register/art-photography-27",
 "posted": ""
 },
 {
@@ -974,15 +985,6 @@
 "detail": "Music Scholarships and Awards \u2014 Incoming First-Year Students, Fall 2027",
 "location": "",
 "link": "https://apply.carrollu.edu/register/fy-music-27",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "Carroll University",
-"detail": "Anne Hardy Art Scholarship \u2014 Incoming First-Year Students, Fall 2027",
-"location": "",
-"link": "https://apply.carrollu.edu/register/art-photography-27",
 "posted": ""
 },
 {
@@ -2520,7 +2522,7 @@
 },
 {
 "section": "Underclassmen Research Programs",
-"name": "\u2705 OPEN]",
+"name": "\ud83d\udd25 CLOSING SOON]",
 "org": "The Rockefeller University / CUNY Hunter College",
 "detail": "Hunter \u00d7 RockEDU Scholars (2027) \u2014 Deadline: Jan 4, 2027, 5:00pm ET (including recommendation)",
 "location": "",
@@ -2588,6 +2590,15 @@
 "detail": "Terry Freshman Scholarship \u2014 Fall 2027",
 "location": "",
 "link": "https://unt.jotformgov.com/262565700036857",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Carroll University",
+"detail": "Anne Hardy Art Scholarship \u2014 Incoming First-Year Students, Fall 2027",
+"location": "",
+"link": "https://apply.carrollu.edu/register/art-photography-27",
 "posted": ""
 },
 {
@@ -2687,15 +2698,6 @@
 "detail": "Music Scholarships and Awards \u2014 Incoming First-Year Students, Fall 2027",
 "location": "",
 "link": "https://apply.carrollu.edu/register/fy-music-27",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "Carroll University",
-"detail": "Anne Hardy Art Scholarship \u2014 Incoming First-Year Students, Fall 2027",
-"location": "",
-"link": "https://apply.carrollu.edu/register/art-photography-27",
 "posted": ""
 },
 {
