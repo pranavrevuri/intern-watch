@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-23T18:59:02.093329+00:00",
+"checked_at": "2026-12-23T23:31:35.228864+00:00",
 "seen_keys": [
 "addleshaw goddard::\u2705 open]",
 "adobe::\u2705 open]",
@@ -60,6 +60,7 @@
 "coca-cola scholars foundation::\ud83d\udd25 closing soon]",
 "coinbase::\ud83d\udd25 closing soon]",
 "cornell university / einaudi center::\u2705 open]",
+"cornell university / einaudi center::\ud83d\udd25 closing soon]",
 "covington & burling::\u2705 open]",
 "ctgt::software engineering intern / research intern, interpretability (summer 2027)",
 "cubist systematic strategies::quantitative developer intern",
@@ -250,6 +251,7 @@
 "sisterson & co. llp::\u2705 open]",
 "skydio::software engineer intern (fall 2026 / winter 2027)",
 "slaughter and may::\u2705 open]",
+"slaughter and may::\ud83d\udd25 closing soon]",
 "sofi::\ud83d\udd25 closing soon]",
 "stanford university \u2014 public humanities::\u2705 open]",
 "stanford university \u2014 public humanities::\ud83d\udd25 closing soon]",
@@ -355,6 +357,24 @@
 "detail": "FTTP \u2014 First-Year Trading & Technology \u2014 London (2027) \u2014 Deadline: January 3, 2027 (11:59 PM GMT)",
 "location": "",
 "link": "https://www.janestreet.com/apply-fttp-ldn/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Slaughter and May",
+"detail": "Spring Forward Programme (2027) \u2014 Deadline: January 6, 2027 at 11:59 PM GMT",
+"location": "",
+"link": "https://joinus.slaughterandmay.com/V2/ViewVacancy?enc=mEgrBL4XQK0+ld8aNkwYmGliSsD0jQHs9hCoNm3AZC1rh/REER5YjzKFjNQXgVZrPn8oGvTgXiZiXgWFopswjDec1395ZVnNdt62DewzSM0ME0C5K2EwSeFmZSu8Q26XDBvazViZhaCD9/PZid6hLg==",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Slaughter and May",
+"detail": "Spring Open Days (2027) \u2014 Deadline: January 6, 2027 at 11:59 PM GMT",
+"location": "",
+"link": "https://joinus.slaughterandmay.com/V2/ViewVacancy?enc=mEgrBL4XQK0+ld8aNkwYmJ/b9Dl+yTPR82VSONh9nnPMBOBcTGoApK7ARem/PL8yewyOXQ9+WvFl13jtU4QodlLQplejT/I00Rzm3kCsVXWrR0vbDtq/92dpDuZ8lWOX79YsEPvYqkBLKuNTd+OBsg==",
 "posted": ""
 },
 {
@@ -526,24 +546,6 @@
 "detail": "London First-Year Insight Days \u2014 In-Person / Virtual (2027) \u2014 Deadline: February 12, 2027 (time/timezone not published)",
 "location": "",
 "link": "https://gibsondunn.grad.allhires.com/app/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Slaughter and May",
-"detail": "Spring Forward Programme (2027) \u2014 Deadline: January 6, 2027 at 11:59 PM GMT",
-"location": "",
-"link": "https://joinus.slaughterandmay.com/V2/ViewVacancy?enc=mEgrBL4XQK0+ld8aNkwYmGliSsD0jQHs9hCoNm3AZC1rh/REER5YjzKFjNQXgVZrPn8oGvTgXiZiXgWFopswjDec1395ZVnNdt62DewzSM0ME0C5K2EwSeFmZSu8Q26XDBvazViZhaCD9/PZid6hLg==",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Slaughter and May",
-"detail": "Spring Open Days (2027) \u2014 Deadline: January 6, 2027 at 11:59 PM GMT",
-"location": "",
-"link": "https://joinus.slaughterandmay.com/V2/ViewVacancy?enc=mEgrBL4XQK0+ld8aNkwYmJ/b9Dl+yTPR82VSONh9nnPMBOBcTGoApK7ARem/PL8yewyOXQ9+WvFl13jtU4QodlLQplejT/I00Rzm3kCsVXWrR0vbDtq/92dpDuZ8lWOX79YsEPvYqkBLKuNTd+OBsg==",
 "posted": ""
 },
 {
@@ -818,7 +820,7 @@
 },
 {
 "section": "Underclassmen Research Programs",
-"name": "\u2705 OPEN]",
+"name": "\ud83d\udd25 CLOSING SOON]",
 "org": "Cornell University / Einaudi Center",
 "detail": "Laidlaw Leadership and Research Program, 2027\u20132029 \u2014 Deadline: January 6, 2027 (time zone not published)",
 "location": "",
@@ -2072,6 +2074,24 @@
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Slaughter and May",
+"detail": "Spring Forward Programme (2027) \u2014 Deadline: January 6, 2027 at 11:59 PM GMT",
+"location": "",
+"link": "https://joinus.slaughterandmay.com/V2/ViewVacancy?enc=mEgrBL4XQK0+ld8aNkwYmGliSsD0jQHs9hCoNm3AZC1rh/REER5YjzKFjNQXgVZrPn8oGvTgXiZiXgWFopswjDec1395ZVnNdt62DewzSM0ME0C5K2EwSeFmZSu8Q26XDBvazViZhaCD9/PZid6hLg==",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Slaughter and May",
+"detail": "Spring Open Days (2027) \u2014 Deadline: January 6, 2027 at 11:59 PM GMT",
+"location": "",
+"link": "https://joinus.slaughterandmay.com/V2/ViewVacancy?enc=mEgrBL4XQK0+ld8aNkwYmJ/b9Dl+yTPR82VSONh9nnPMBOBcTGoApK7ARem/PL8yewyOXQ9+WvFl13jtU4QodlLQplejT/I00Rzm3kCsVXWrR0vbDtq/92dpDuZ8lWOX79YsEPvYqkBLKuNTd+OBsg==",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Optiver",
 "detail": "FutureFocus: Quants (2027) \u2014 Deadline: February 1, 2027 (23:59 CET)",
@@ -2239,24 +2259,6 @@
 "detail": "London First-Year Insight Days \u2014 In-Person / Virtual (2027) \u2014 Deadline: February 12, 2027 (time/timezone not published)",
 "location": "",
 "link": "https://gibsondunn.grad.allhires.com/app/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Slaughter and May",
-"detail": "Spring Forward Programme (2027) \u2014 Deadline: January 6, 2027 at 11:59 PM GMT",
-"location": "",
-"link": "https://joinus.slaughterandmay.com/V2/ViewVacancy?enc=mEgrBL4XQK0+ld8aNkwYmGliSsD0jQHs9hCoNm3AZC1rh/REER5YjzKFjNQXgVZrPn8oGvTgXiZiXgWFopswjDec1395ZVnNdt62DewzSM0ME0C5K2EwSeFmZSu8Q26XDBvazViZhaCD9/PZid6hLg==",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Slaughter and May",
-"detail": "Spring Open Days (2027) \u2014 Deadline: January 6, 2027 at 11:59 PM GMT",
-"location": "",
-"link": "https://joinus.slaughterandmay.com/V2/ViewVacancy?enc=mEgrBL4XQK0+ld8aNkwYmJ/b9Dl+yTPR82VSONh9nnPMBOBcTGoApK7ARem/PL8yewyOXQ9+WvFl13jtU4QodlLQplejT/I00Rzm3kCsVXWrR0vbDtq/92dpDuZ8lWOX79YsEPvYqkBLKuNTd+OBsg==",
 "posted": ""
 },
 {
@@ -2531,7 +2533,7 @@
 },
 {
 "section": "Underclassmen Research Programs",
-"name": "\u2705 OPEN]",
+"name": "\ud83d\udd25 CLOSING SOON]",
 "org": "Cornell University / Einaudi Center",
 "detail": "Laidlaw Leadership and Research Program, 2027\u20132029 \u2014 Deadline: January 6, 2027 (time zone not published)",
 "location": "",
