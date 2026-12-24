@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-24T17:56:24.458739+00:00",
+"checked_at": "2026-12-24T22:54:01.064143+00:00",
 "seen_keys": [
 "addleshaw goddard::\u2705 open]",
 "adobe::\u2705 open]",
@@ -232,6 +232,7 @@
 "rmit university / idea::\u2705 open]",
 "rmit university / idea::\ud83d\udd25 closing soon]",
 "ronald reagan presidential foundation & institute::\u2705 open]",
+"ronald reagan presidential foundation & institute::\ud83d\udd25 closing soon]",
 "rpc (reynolds porter chamberlain)::\u2705 open]",
 "salesforce::ai builder, emerging talent",
 "salesforce::futureforce launchpad",
@@ -892,6 +893,15 @@
 },
 {
 "section": "Rising Freshmen & First-Year Opportunities",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Ronald Reagan Presidential Foundation & Institute",
+"detail": "GE-Reagan Foundation Scholarship Program 2027",
+"location": "",
+"link": "https://apply.mykaleidoscope.com/program/GEReagan2027Scholarship",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
 "name": "\u2705 OPEN]",
 "org": "Wayne State College",
 "detail": "Career Scholars Cooperative Education Program \u2014 Incoming Freshmen (Fall 2027)",
@@ -996,15 +1006,6 @@
 "detail": "Happen Program \u2014 Summer 2027 (Incoming College Freshmen / Recent High School Graduates Entering WVU in Fall 2027; West Virginia Residents; U.S. Citizens; Must M",
 "location": "",
 "link": "https://redcap.link/HAPPEN22",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "Ronald Reagan Presidential Foundation & Institute",
-"detail": "GE-Reagan Foundation Scholarship Program 2027",
-"location": "",
-"link": "https://apply.mykaleidoscope.com/program/GEReagan2027Scholarship",
 "posted": ""
 },
 {
@@ -2605,6 +2606,15 @@
 },
 {
 "section": "Rising Freshmen & First-Year Opportunities",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Ronald Reagan Presidential Foundation & Institute",
+"detail": "GE-Reagan Foundation Scholarship Program 2027",
+"location": "",
+"link": "https://apply.mykaleidoscope.com/program/GEReagan2027Scholarship",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
 "name": "\u2705 OPEN]",
 "org": "Wayne State College",
 "detail": "Career Scholars Cooperative Education Program \u2014 Incoming Freshmen (Fall 2027)",
@@ -2709,15 +2719,6 @@
 "detail": "Happen Program \u2014 Summer 2027 (Incoming College Freshmen / Recent High School Graduates Entering WVU in Fall 2027; West Virginia Residents; U.S. Citizens; Must M",
 "location": "",
 "link": "https://redcap.link/HAPPEN22",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "Ronald Reagan Presidential Foundation & Institute",
-"detail": "GE-Reagan Foundation Scholarship Program 2027",
-"location": "",
-"link": "https://apply.mykaleidoscope.com/program/GEReagan2027Scholarship",
 "posted": ""
 },
 {
