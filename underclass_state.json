@@ -1,5 +1,5 @@
 {
-"checked_at": "2026-12-31T17:53:59.911939+00:00",
+"checked_at": "2026-12-31T21:34:37.942662+00:00",
 "seen_keys": [
 "addleshaw goddard::\u2705 open]",
 "adobe::\u2705 open]",
@@ -126,6 +126,7 @@
 "hudson river trading::software engineering intern (summer 2027, c++ / python)",
 "hudson river trading::\u2705 open]",
 "icahn school of medicine at mount sinai::\u2705 open]",
+"icahn school of medicine at mount sinai::\ud83d\udd25 closing soon]",
 "imc trading::machine learning research intern (summer 2027)",
 "imc trading::software engineer intern (summer 2027)",
 "imc trading::\u2705 open]",
@@ -135,6 +136,7 @@
 "jack kent cooke foundation::\u2705 open]",
 "jack kent cooke foundation::\ud83d\udd25 closing soon]",
 "jackie robinson foundation::\u2705 open]",
+"jackie robinson foundation::\ud83d\udd25 closing soon]",
 "james madison university::\u2705 open]",
 "jane street::focus (replaces jsip)",
 "jane street::fttp",
@@ -380,6 +382,15 @@
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Icahn School of Medicine at Mount Sinai",
+"detail": "FlexMed Early Assurance Program \u2014 2027 Application \u2014 Deadline: January 14, 2027 at 11:59 PM EST, including all materials",
+"location": "",
+"link": "https://applymd.mssm.edu/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Optiver",
 "detail": "FutureFocus: Quants (2027) \u2014 Deadline: February 1, 2027 (23:59 CET)",
@@ -502,15 +513,6 @@
 "detail": "2027 Summer Leadership Program \u2014 Atlanta/Alpharetta \u2014 Deadline: No deadline published; live job-specific application",
 "location": "",
 "link": "https://novoco.wd108.myworkdayjobs.com/en-US/Novogradac/job/Atlanta-Alpharetta-GA/XMLNAME-2027-Summer-Leadership-Program-_JR100566",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Icahn School of Medicine at Mount Sinai",
-"detail": "FlexMed Early Assurance Program \u2014 2027 Application \u2014 Deadline: January 14, 2027 at 11:59 PM EST, including all materials",
-"location": "",
-"link": "https://applymd.mssm.edu/",
 "posted": ""
 },
 {
@@ -911,6 +913,15 @@
 },
 {
 "section": "Rising Freshmen & First-Year Opportunities",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Jackie Robinson Foundation",
+"detail": "JRF Scholarship \u2014 2027 Incoming Scholars",
+"location": "",
+"link": "https://connect.jackierobinson.org/apply/?sr=2b0e2158-b8d1-42d8-bf59-cb30db9eb796",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
 "name": "\u2705 OPEN]",
 "org": "Wayne State College",
 "detail": "Career Scholars Cooperative Education Program \u2014 Incoming Freshmen (Fall 2027)",
@@ -1006,15 +1017,6 @@
 "detail": "Happen Program \u2014 Summer 2027 (Incoming College Freshmen / Recent High School Graduates Entering WVU in Fall 2027; West Virginia Residents; U.S. Citizens; Must M",
 "location": "",
 "link": "https://redcap.link/HAPPEN22",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "Jackie Robinson Foundation",
-"detail": "JRF Scholarship \u2014 2027 Incoming Scholars",
-"location": "",
-"link": "https://connect.jackierobinson.org/apply/?sr=2b0e2158-b8d1-42d8-bf59-cb30db9eb796",
 "posted": ""
 },
 {
@@ -2093,6 +2095,15 @@
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Icahn School of Medicine at Mount Sinai",
+"detail": "FlexMed Early Assurance Program \u2014 2027 Application \u2014 Deadline: January 14, 2027 at 11:59 PM EST, including all materials",
+"location": "",
+"link": "https://applymd.mssm.edu/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Optiver",
 "detail": "FutureFocus: Quants (2027) \u2014 Deadline: February 1, 2027 (23:59 CET)",
@@ -2215,15 +2226,6 @@
 "detail": "2027 Summer Leadership Program \u2014 Atlanta/Alpharetta \u2014 Deadline: No deadline published; live job-specific application",
 "location": "",
 "link": "https://novoco.wd108.myworkdayjobs.com/en-US/Novogradac/job/Atlanta-Alpharetta-GA/XMLNAME-2027-Summer-Leadership-Program-_JR100566",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Icahn School of Medicine at Mount Sinai",
-"detail": "FlexMed Early Assurance Program \u2014 2027 Application \u2014 Deadline: January 14, 2027 at 11:59 PM EST, including all materials",
-"location": "",
-"link": "https://applymd.mssm.edu/",
 "posted": ""
 },
 {
@@ -2624,6 +2626,15 @@
 },
 {
 "section": "Rising Freshmen & First-Year Opportunities",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Jackie Robinson Foundation",
+"detail": "JRF Scholarship \u2014 2027 Incoming Scholars",
+"location": "",
+"link": "https://connect.jackierobinson.org/apply/?sr=2b0e2158-b8d1-42d8-bf59-cb30db9eb796",
+"posted": ""
+},
+{
+"section": "Rising Freshmen & First-Year Opportunities",
 "name": "\u2705 OPEN]",
 "org": "Wayne State College",
 "detail": "Career Scholars Cooperative Education Program \u2014 Incoming Freshmen (Fall 2027)",
@@ -2719,15 +2730,6 @@
 "detail": "Happen Program \u2014 Summer 2027 (Incoming College Freshmen / Recent High School Graduates Entering WVU in Fall 2027; West Virginia Residents; U.S. Citizens; Must M",
 "location": "",
 "link": "https://redcap.link/HAPPEN22",
-"posted": ""
-},
-{
-"section": "Rising Freshmen & First-Year Opportunities",
-"name": "\u2705 OPEN]",
-"org": "Jackie Robinson Foundation",
-"detail": "JRF Scholarship \u2014 2027 Incoming Scholars",
-"location": "",
-"link": "https://connect.jackierobinson.org/apply/?sr=2b0e2158-b8d1-42d8-bf59-cb30db9eb796",
 "posted": ""
 },
 {
