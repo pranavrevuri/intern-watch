@@ -1,5 +1,5 @@
 {
-"checked_at": "2027-01-01T18:33:24.265209+00:00",
+"checked_at": "2027-01-01T23:37:01.477483+00:00",
 "seen_keys": [
 "addleshaw goddard::\u2705 open]",
 "adobe::\u2705 open]",
@@ -164,6 +164,7 @@
 "liveramp::software engineer intern, pixel serving",
 "lufco::summer intern (cs / software / engineering) \ud83c\uddfa\ud83c\uddf8",
 "macfarlanes::\u2705 open]",
+"macfarlanes::\ud83d\udd25 closing soon]",
 "mayer brown::\u2705 open]",
 "microsoft::explore",
 "microsoft::learn student ambassadors",
@@ -204,6 +205,7 @@
 "optiver::\u2705 open]",
 "optiver::\ud83d\udd25 closing soon]",
 "osborne clarke::\u2705 open]",
+"osborne clarke::\ud83d\udd25 closing soon]",
 "outreachy::outreachy",
 "palantir::accelerate",
 "palantir::forward deployed software engineer intern, commercial (summer 2027, grad dec 2027 / spring 2028)",
@@ -391,6 +393,33 @@
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "MLT (Management Leadership for Tomorrow)",
+"detail": "Career Prep (Class of 2029) \u2014 Deadline: February 15, 2027 (11:59 PM EST) final; January 15, 2027 general deadline; SWE/Technology/Corporate Priority November 1,",
+"location": "",
+"link": "https://mlt.smapply.org/prog/careerprep2029_application/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Macfarlanes",
+"detail": "First Year Insight Scheme 2027 (First-year students on a three-year degree or second-year students on a four-year degree; any discipline; UK right to work requi",
+"location": "",
+"link": "https://apply.candidats.io/267c1af6-28a4-4634-8fdf-34cd677ae806",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Osborne Clarke",
+"detail": "Insight Scheme \u2014 April 2027, Bristol, London or Reading (First-year law and second-year non-law students; two days over the Easter break, mix of virtual and in-",
+"location": "",
+"link": "https://apply.candidats.io/7369fe72-8908-46dc-94cf-1c8279953bfa",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Optiver",
 "detail": "FutureFocus: Quants (2027) \u2014 Deadline: February 1, 2027 (23:59 CET)",
@@ -405,15 +434,6 @@
 "detail": "Golden Apple Scholars \u2014 College Freshman/Sophomore Track, 2026\u201327 Application \u2014 Deadline: March 1, 2027 final (December 1, 2026 priority date has passed; time a",
 "location": "",
 "link": "https://goldenapple-38434.app451.sites.451.io/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "MLT (Management Leadership for Tomorrow)",
-"detail": "Career Prep (Class of 2029) \u2014 Deadline: February 15, 2027 (11:59 PM EST) final; January 15, 2027 general deadline; SWE/Technology/Corporate Priority November 1,",
-"location": "",
-"link": "https://mlt.smapply.org/prog/careerprep2029_application/",
 "posted": ""
 },
 {
@@ -590,15 +610,6 @@
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
-"org": "Macfarlanes",
-"detail": "First Year Insight Scheme 2027 (First-year students on a three-year degree or second-year students on a four-year degree; any discipline; UK right to work requi",
-"location": "",
-"link": "https://apply.candidats.io/267c1af6-28a4-4634-8fdf-34cd677ae806",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
 "org": "Simmons & Simmons",
 "detail": "Spring Insight Scheme 2027 \u2014 London (First-year law and non-law students, or penultimate-year non-law students; paid \u00a3150 for the two days; April 20\u201321, 2027; t",
 "location": "",
@@ -657,15 +668,6 @@
 "detail": "UK First Years Insight Scheme 2027 (First-year undergraduates only, any degree discipline; second-years on four-year courses not eligible; unpaid; two days, Apr",
 "location": "",
 "link": "https://apply.candidats.io/690310eb-7ada-4577-9c2d-a11056e261a9",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Osborne Clarke",
-"detail": "Insight Scheme \u2014 April 2027, Bristol, London or Reading (First-year law and second-year non-law students; two days over the Easter break, mix of virtual and in-",
-"location": "",
-"link": "https://apply.candidats.io/7369fe72-8908-46dc-94cf-1c8279953bfa",
 "posted": ""
 },
 {
@@ -2104,6 +2106,33 @@
 },
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "MLT (Management Leadership for Tomorrow)",
+"detail": "Career Prep (Class of 2029) \u2014 Deadline: February 15, 2027 (11:59 PM EST) final; January 15, 2027 general deadline; SWE/Technology/Corporate Priority November 1,",
+"location": "",
+"link": "https://mlt.smapply.org/prog/careerprep2029_application/",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Macfarlanes",
+"detail": "First Year Insight Scheme 2027 (First-year students on a three-year degree or second-year students on a four-year degree; any discipline; UK right to work requi",
+"location": "",
+"link": "https://apply.candidats.io/267c1af6-28a4-4634-8fdf-34cd677ae806",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
+"name": "\ud83d\udd25 CLOSING SOON]",
+"org": "Osborne Clarke",
+"detail": "Insight Scheme \u2014 April 2027, Bristol, London or Reading (First-year law and second-year non-law students; two days over the Easter break, mix of virtual and in-",
+"location": "",
+"link": "https://apply.candidats.io/7369fe72-8908-46dc-94cf-1c8279953bfa",
+"posted": ""
+},
+{
+"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
 "org": "Optiver",
 "detail": "FutureFocus: Quants (2027) \u2014 Deadline: February 1, 2027 (23:59 CET)",
@@ -2118,15 +2147,6 @@
 "detail": "Golden Apple Scholars \u2014 College Freshman/Sophomore Track, 2026\u201327 Application \u2014 Deadline: March 1, 2027 final (December 1, 2026 priority date has passed; time a",
 "location": "",
 "link": "https://goldenapple-38434.app451.sites.451.io/",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "MLT (Management Leadership for Tomorrow)",
-"detail": "Career Prep (Class of 2029) \u2014 Deadline: February 15, 2027 (11:59 PM EST) final; January 15, 2027 general deadline; SWE/Technology/Corporate Priority November 1,",
-"location": "",
-"link": "https://mlt.smapply.org/prog/careerprep2029_application/",
 "posted": ""
 },
 {
@@ -2303,15 +2323,6 @@
 {
 "section": "Underclassmen Programs (Fellowships, Externships, etc.)",
 "name": "\u2705 OPEN]",
-"org": "Macfarlanes",
-"detail": "First Year Insight Scheme 2027 (First-year students on a three-year degree or second-year students on a four-year degree; any discipline; UK right to work requi",
-"location": "",
-"link": "https://apply.candidats.io/267c1af6-28a4-4634-8fdf-34cd677ae806",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
 "org": "Simmons & Simmons",
 "detail": "Spring Insight Scheme 2027 \u2014 London (First-year law and non-law students, or penultimate-year non-law students; paid \u00a3150 for the two days; April 20\u201321, 2027; t",
 "location": "",
@@ -2370,15 +2381,6 @@
 "detail": "UK First Years Insight Scheme 2027 (First-year undergraduates only, any degree discipline; second-years on four-year courses not eligible; unpaid; two days, Apr",
 "location": "",
 "link": "https://apply.candidats.io/690310eb-7ada-4577-9c2d-a11056e261a9",
-"posted": ""
-},
-{
-"section": "Underclassmen Programs (Fellowships, Externships, etc.)",
-"name": "\u2705 OPEN]",
-"org": "Osborne Clarke",
-"detail": "Insight Scheme \u2014 April 2027, Bristol, London or Reading (First-year law and second-year non-law students; two days over the Easter break, mix of virtual and in-",
-"location": "",
-"link": "https://apply.candidats.io/7369fe72-8908-46dc-94cf-1c8279953bfa",
 "posted": ""
 },
 {
